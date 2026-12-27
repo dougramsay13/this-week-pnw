@@ -144,7 +144,15 @@ function setSky({ date, hour, dst }) {
   const decl = -23.44 * Math.cos(2 * Math.PI * (n + 10) / 365) * Math.PI / 180;
   const half = Math.acos(-Math.tan(47.67 * Math.PI / 180) * Math.tan(decl)) * 12 / Math.PI;
   const mid = 12.15 + (dst ? 1 : 0), rise = mid - half, set = mid + half;
-  document.body.dataset.sky = hour < rise - .8 || hour > set + .8 ? "night" : hour < rise + 1 ? "dawn" : hour > set - 1.25 ? "sunset" : "day";
+  const sky = hour < rise - .8 || hour > set + .8 ? "night" : hour < rise + 1 ? "dawn" : hour > set - 1.25 ? "sunset" : "day";
+  const art = $("art");
+  if (art.dataset.sky === sky) return;
+  document.body.dataset.sky = art.dataset.sky = sky;
+  art.classList.remove("ready");
+  art.onload = () => art.classList.add("ready");
+  art.sizes = "max(100vw, 680px)";
+  art.srcset = [1400, 2100, 3061].map(w => `art/${sky}-${w}.webp ${w}w`).join(", ");
+  document.querySelector('meta[name="theme-color"]').content = { day: "#1E5F8C", dawn: "#22375A", sunset: "#3E3A60", night: "#0B1D3D" }[sky];
 }
 // Minutes after midnight for the first time mentioned, so each day reads in order. Unknown times go last.
 function startOf(ev) {

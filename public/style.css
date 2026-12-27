@@ -4,12 +4,12 @@
 :root {
   --ink: #123049; --soft: #4B6374; --line: #DCE6EB; --mist: #F0F6F8; --card: #fff; --glow: #C8412B;
   --display: Gabarito, "Trebuchet MS", sans-serif; --body: Figtree, Verdana, sans-serif;
-  /* Sky, set by the time of day in Seattle */
-  --s1: #1D5F96; --s2: #3F8FC0; --s3: #B5DDEB; --m1: #6E9DB8; --m2: #2F6A74; --w: #1B4C63; --lit: #E9F6FA; --snow: #fff;
+  /* Sky colors behind the header art, set by the time of day in Seattle */
+  --s1: #2F7DB0; --s2: #7FB6CE;
 }
-[data-sky="dawn"] { --s1: #33447C; --s2: #8A6A9E; --s3: #FBC3A2; --m1: #75699A; --m2: #3A4A72; --w: #2B3A62; --lit: #FFE3A8; --snow: #FBD9CC; }
-[data-sky="sunset"] { --s1: #2C3B7A; --s2: #8E5593; --s3: #FBA673; --m1: #6B4F88; --m2: #36396B; --w: #252C57; --lit: #FFD98A; --snow: #F5B7A0; }
-[data-sky="night"] { --s1: #0F1D40; --s2: #1F3A68; --s3: #3E6E8E; --m1: #2A4A70; --m2: #182F50; --w: #11233F; --lit: #FFD98A; --snow: #5F86A5; }
+[data-sky="dawn"] { --s1: #2E4468; --s2: #6A7793; }
+[data-sky="sunset"] { --s1: #54476F; --s2: #A35E68; }
+[data-sky="night"] { --s1: #0D2143; --s2: #1C3560; }
 [data-area="easy-hop"] { --a: #0B5A5C; --b: #2A8050; --tint: #DDF3EB; }
 [data-area="west-seattle"] { --a: #1B4596; --b: #1A7799; --tint: #DEEEFA; }
 [data-area="eastside-nearby"] { --a: #A5303F; --b: #C2561C; --tint: #FDE9DC; }
@@ -30,15 +30,16 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid #1B74C5; outline-offset: 2px; }
 
 /* Sky */
-.sky { position: relative; color: #fff; background: linear-gradient(var(--s1), var(--s2) 52%, var(--s3) 88%); padding: calc(24px + env(safe-area-inset-top)) 0 168px; overflow: hidden; }
-.sky-top { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
-h1 { font-size: clamp(2.1rem, 8.5vw, 3.75rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
-.sky p { margin-top: 10px; font-size: 1.0625rem; line-height: 1.35; text-wrap: balance; }
+/* The art is placed by the Space Needle's tip, so the title always sits on open sky and the ferry stays above the week card. */
+.sky { --tip: 134px; --art: max(100vw, 680px); position: relative; isolation: isolate; overflow: hidden; color: #fff; background: linear-gradient(var(--s1) 30%, var(--s2)); height: min(calc(var(--tip) + var(--art) * .204 + 50px + env(safe-area-inset-top)), 680px); padding-top: calc(22px + env(safe-area-inset-top)); }
+.art { position: absolute; z-index: -2; width: var(--art); height: auto; max-width: none; top: calc(var(--tip) + env(safe-area-inset-top) - var(--art) * .154); left: calc((100vw - var(--art)) * .47); -webkit-mask: linear-gradient(transparent, #000 22%); mask: linear-gradient(transparent, #000 22%); opacity: 0; transition: opacity .5s; }
+.art.ready { opacity: 1; }
+.sky::after { content: ""; position: absolute; z-index: -1; inset: 0 0 auto; height: 210px; background: linear-gradient(rgb(8 30 60 / .5), rgb(8 30 60 / .32) 55%, transparent); }
+.sky-top { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+h1 { font-size: clamp(1.5rem, 7.8vw, 3.75rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
+.sky p { margin-top: 6px; font-size: 1.0625rem; line-height: 1.35; text-wrap: balance; }
 .saved-btn { flex: none; display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px 0 11px; border-radius: 22px; background: #fff; color: var(--ink); font-weight: 600; }
 .saved-btn svg { width: 19px; } .saved-btn b { min-width: 1ch; }
-.ridges { position: absolute; inset: auto 0 0; width: 100%; height: 150px; stroke: none; }
-.r1 { fill: var(--m1); } .r2 { fill: var(--m2); } .water, .ferry { fill: var(--w); } .snow { fill: var(--snow); opacity: .85; } .lights { fill: var(--lit); }
-.ferry path:not(.lights) { fill: #F4F8FA; } [data-sky="night"] .ferry path:not(.lights) { fill: #8FA6BA; } .ferry .lights { fill: var(--w); } [data-sky="night"] .ferry .lights, [data-sky="sunset"] .ferry .lights { fill: #FFC24D; }
 
 /* Week */
 .week { position: sticky; top: -58px; z-index: 5; margin-top: -34px; padding-top: 8px; }
@@ -122,7 +123,7 @@ dialog::backdrop { background: rgb(15 29 64 / .55); }
 
 @media (min-width: 720px) {
   .wrap { padding-inline: 28px; }
-  .sky { padding-top: 40px; padding-bottom: 190px; } .sky p { font-size: 1.1875rem; } .ridges { height: 170px; }
+  .sky { --tip: 164px; padding-top: 36px; } .sky p { font-size: 1.1875rem; }
   .week-card { display: grid; grid-template-columns: 1fr 156px; padding: 8px; gap: 8px; }
   .day { min-height: 68px; }
   .week { top: 0; } .days { order: -1; }
