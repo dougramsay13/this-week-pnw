@@ -31,5 +31,10 @@ for (const e of d.events ?? []) {
 if (ids.size < 20) errs.push(`only ${ids.size} events; at least 20 needed`);
 if ((d.topPicks ?? []).length < 6) errs.push("topPicks needs at least 6 (3 shown, 3 backups)");
 for (const p of d.topPicks ?? []) if (!ids.has(p)) errs.push(`top pick "${p}" is not an event`);
+if ((d.events ?? []).filter(e => !e.direct).length > ids.size / 4) errs.push("more than a quarter of events lack a direct link");
+// Same venue and day is often one show listed twice, but a venue can host two, so this only warns.
+const slots = {};
+for (const e of d.events ?? []) for (const x of e.dates ?? []) (slots[(e.venue ?? "").split(",")[0].toLowerCase().replace(/^the /, "") + " on " + x] ??= []).push(e.title);
+for (const [k, t] of Object.entries(slots)) if (t.length > 1) console.warn(`Check for a duplicate at ${k}: ${t.join(" / ")}`);
 if (errs.length) { console.error("Not publishing:\n- " + errs.join("\n- ")); process.exit(1); }
 console.log(`OK: ${ids.size} events, ${d.updated} to ${d.coversThrough}`);

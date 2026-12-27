@@ -4,11 +4,12 @@
   "topPicks": [
     "tractor-square-dance-dec28",
     "bellevue-nye-market",
+    "elysian-escape-the-winter",
     "alki-polar-plunge-2027",
-    "raptors-skagit-flats",
-    "paris-chansons",
-    "pearl-django",
-    "kenyon-pocket-sessions-jan"
+    "reubens-na-beer-mile",
+    "jazz-vespers-tabor",
+    "chai-blending",
+    "pearl-django"
   ],
   "events": [
     {
@@ -123,6 +124,52 @@
       "direct": true
     },
     {
+      "id": "great-notion-pasta-dec27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "6:00 PM",
+      "area": "easy-hop",
+      "category": "tasting",
+      "title": "Pasta Making with Chef Tissany",
+      "venue": "Great Notion Brewing, Georgetown",
+      "why": "Make fresh pasta by hand at a brewery.",
+      "tickets": "About $66",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "dumpling-paper-cut",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "2:00 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Lunar New Year Dumpling and Paper-Cut Workshop",
+      "venue": "Coyote Central, Central District",
+      "why": "Fold dumplings and try paper cutting in one afternoon.",
+      "tickets": "Check listing",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "ink-drinker-silent-reading",
+      "dates": [
+        "2026-12-27",
+        "2027-01-03"
+      ],
+      "time": "6:00–8:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Silent Reading",
+      "venue": "The Ink Drinker, Ballard",
+      "why": "Read your own book in good company, with no homework and no discussion.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/silent-reading-at-the-ink-drinker-7/2026-12-27/",
+      "direct": true
+    },
+    {
       "id": "dlux-trio-alley",
       "dates": [
         "2026-12-27",
@@ -156,7 +203,7 @@
       "title": "Garden d'Lights",
       "venue": "Bellevue Botanical Garden, Bellevue",
       "why": "The final week of the botanical garden's light display.",
-      "tickets": "Check tickets",
+      "tickets": "$10 online; free for 10 and under",
       "url": "https://bellevuebotanical.org/garden-dlights/",
       "direct": true
     },
@@ -176,6 +223,45 @@
       "why": "Last four days to meet the reindeer this season.",
       "tickets": "Check tickets",
       "url": "https://www.zevago.app/events/issaquah-reindeer-festival-at-cougar-mountain-zoo-through-de-xong1",
+      "direct": true
+    },
+    {
+      "id": "tulalip-lights-ice",
+      "dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "time": "4:00–10:00 PM",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Tulalip Lights and Ice",
+      "venue": "Tulalip Amphitheatre, Tulalip",
+      "why": "A free outdoor light display north of Everett.",
+      "tickets": "Free",
+      "url": "https://www.quilcedavillage.com/TulalipLightsAndIce",
+      "direct": true
+    },
+    {
+      "id": "425-under-the-puddle",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "3:30–5:30 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "Under the Puddle at 425 Cellars",
+      "venue": "425 Cellars, Woodinville",
+      "why": "Live music with an afternoon tasting.",
+      "tickets": "Wine purchase required",
+      "url": "https://425cellars.com/event/live-music-with-under-the-puddle/",
       "direct": true
     },
     {
@@ -239,6 +325,22 @@
       "direct": true
     },
     {
+      "id": "reubens-commander",
+      "dates": [
+        "2026-12-28",
+        "2027-01-04"
+      ],
+      "time": "6:00–9:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Magic Monday Casual Commander",
+      "venue": "Reuben's Brews Taproom, Ballard",
+      "why": "Casual Magic: The Gathering tables at the taproom.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/magic-monday-casual-commander-night-reubens-brews-ballard-taproom/2026-12-28/",
+      "direct": true
+    },
+    {
       "id": "westside-trio-alley",
       "dates": [
         "2026-12-28",
@@ -272,17 +374,18 @@
     {
       "id": "model-train-festival-30",
       "dates": [
-        "2026-12-28"
+        "2026-12-28",
+        "2027-01-01"
       ],
-      "time": "Check venue",
+      "time": "10:00 AM–5:00 PM on Jan 1; check hours for Dec 28",
       "area": "eastside-nearby",
       "category": "community",
       "title": "30th Annual Model Train Festival",
       "venue": "Washington State History Museum, Tacoma",
       "why": "A milestone year for the museum's model railroad takeover. It runs on other dates too.",
       "tickets": "Check museum",
-      "url": "https://everout.com/seattle/top-events/",
-      "direct": false
+      "url": "https://www.washingtonhistory.org/event/mtf-event-30/",
+      "direct": true
     },
     {
       "id": "carlos-dias-samba",
@@ -330,6 +433,37 @@
       "direct": true
     },
     {
+      "id": "astir-drink-and-draw",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Drink and Draw",
+      "venue": "a/stir, Capitol Hill",
+      "why": "Bring a sketchbook, order a drink and draw with other people.",
+      "tickets": "Free",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "artemis-byoc",
+      "dates": [
+        "2026-12-29",
+        "2027-01-05"
+      ],
+      "time": "5:00–7:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "BYOC: Bring Your Own Craft",
+      "venue": "Artemis Coffee, Ballard",
+      "why": "A free weekly meetup for whatever you're knitting, gluing or finishing.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/byoc-bring-your-own-craft-at-artemis-coffee/2026-12-29/",
+      "direct": true
+    },
+    {
       "id": "chet-baker-everett",
       "dates": [
         "2026-12-29"
@@ -342,6 +476,21 @@
       "why": "An evening of Chet Baker's cool-jazz repertoire in Everett.",
       "tickets": "Check venue",
       "url": "https://www.earshot.org/event/the-music-of-chet-baker/",
+      "direct": true
+    },
+    {
+      "id": "willows-linzy-collins",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "6:00–8:30 PM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "Linzy Collins by the Fireside",
+      "venue": "Willows Lodge, Woodinville",
+      "why": "Live music in the lodge's fireside lounge.",
+      "tickets": "Check venue",
+      "url": "https://www.willowslodge.com/events/live-entertainment-featuring-linzy-collins/",
       "direct": true
     },
     {
@@ -403,6 +552,111 @@
       "why": "A two-night stand, so you can go Wednesday and skip New Year's Eve crowds.",
       "tickets": "Check venue",
       "url": "https://www.tixr.com/groups/hiddenhall/events/andy-coe-band-nye-2-nights--210887",
+      "direct": true
+    },
+    {
+      "id": "great-notion-gnocchi-dec30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "tasting",
+      "title": "Make Traditional Gnocchi with Chef Jason",
+      "venue": "Great Notion Brewing, Georgetown",
+      "why": "Hands-on gnocchi in a Georgetown taproom.",
+      "tickets": "About $66",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "sashiko-mending",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "6:00 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Sashiko-Style Visible Mending",
+      "venue": "Ugly Baby's Workshop, Seattle",
+      "why": "Learn decorative Japanese-style stitching to repair clothes you love.",
+      "tickets": "$65",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "queer-craft-night-wash",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "6:00 PM (DJ from 8:00)",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Queer Craft Night: Crafting into 2027",
+      "venue": "The Wash, Seattle",
+      "why": "Bring your own project, then stay for the DJ.",
+      "tickets": "RSVP",
+      "url": "https://partiful.com/explore/l/kirkland-wa/parties",
+      "direct": false
+    },
+    {
+      "id": "artemis-cozy-gaming",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "5:00–7:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Cozy Gaming Night",
+      "venue": "Artemis Coffee, Ballard",
+      "why": "A gentle midweek hangout for people who like low-stakes games.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/cozy-gaming-nights-at-artemis-coffee/2026-12-30/",
+      "direct": true
+    },
+    {
+      "id": "high-point-eco-art",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "1:00 PM",
+      "area": "west-seattle",
+      "category": "class",
+      "title": "Eco-Art Through the Seasons: Winter",
+      "venue": "High Point Library, West Seattle",
+      "why": "A free seasonal art session at the branch library.",
+      "tickets": "Free",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "tapster-winter-wonderland",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "7:00–9:00 PM",
+      "area": "eastside-nearby",
+      "category": "class",
+      "title": "Paint and Sip: Winter Wonderland",
+      "venue": "Tapster, Bellevue",
+      "why": "Step-by-step painting at a self-serve taproom. Ages 21+.",
+      "tickets": "$35",
+      "url": "https://wa.stirupthepaint.com/event/winter-wonderland-in-person-paint-night-event-tuesday-700-p-m-in-south-lake-union-with-master-artist-caitlin-larson-21-and-over/",
+      "direct": true
+    },
+    {
+      "id": "willows-flamenco",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "6:00–8:30 PM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "New Age Flamenco by the Fireside",
+      "venue": "Willows Lodge, Woodinville",
+      "why": "Guitar and a fire on a quiet Wednesday.",
+      "tickets": "Check venue",
+      "url": "https://www.willowslodge.com/events/live-entertainment-featuring-new-age-flamenco-1/",
       "direct": true
     },
     {
@@ -571,6 +825,36 @@
       "direct": true
     },
     {
+      "id": "yarn-thread-thursday",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "10:30 AM–12:30 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Yarn and Thread Thursday",
+      "venue": "Cardoon, Ballard",
+      "why": "Morning stitching with company before the evening gets loud.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/yarn-thread-thursdays/2026-12-31/",
+      "direct": true
+    },
+    {
+      "id": "nye-with-norway",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "3:00–9:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "New Year's Eve with Norway",
+      "venue": "Ballard (address on the listing)",
+      "why": "Ring in the new year on Norwegian time, in the neighborhood that would.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/new-years-eve-with-norway/",
+      "direct": true
+    },
+    {
       "id": "ws-bowl-nye",
       "dates": [
         "2026-12-31"
@@ -613,6 +897,51 @@
       "why": "A small-town arts council dance with a $10 door and a cash bar.",
       "tickets": "$10",
       "url": "https://aroundseattle.events/events/the-monroe-arts-council-presents-swing-into-the-new-year-20261231",
+      "direct": true
+    },
+    {
+      "id": "willows-nye-soul",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "8:00 PM–12:15 AM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "New Year's Eve with Richard Taylor Jr. and Taylor'd Soul",
+      "venue": "Willows Lodge, Woodinville",
+      "why": "A soul trio takes the lodge lounge past midnight.",
+      "tickets": "Check venue",
+      "url": "https://www.willowslodge.com/events/new-years-eve-live-entertainment-with-richard-taylor-jr-soulcem/",
+      "direct": true
+    },
+    {
+      "id": "darby-nye-jazz",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "3:00–6:00 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "New Year's Eve Jazz Party: Kareem Kandi World Orchestra",
+      "venue": "Darby Winery, Woodinville",
+      "why": "Daytime jazz and wine that leaves the evening free. RSVP encouraged.",
+      "tickets": "Check venue",
+      "url": "https://darbywinery.com/events/nye2026-jazz",
+      "direct": true
+    },
+    {
+      "id": "synne-cellarbration",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:00–10:00 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "Cellarbration with DA-SH",
+      "venue": "Synne Cellars, Woodinville",
+      "why": "A winery New Year's party that wraps up by 10.",
+      "tickets": "$35",
+      "url": "https://www.synnecellars.com/product/cellarbration-new-years-eve-at-synne/",
       "direct": true
     },
     {
@@ -740,6 +1069,70 @@
       "direct": false
     },
     {
+      "id": "matthews-beach-plunge",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "12:00 PM (kids 11:45)",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Seattle Polar Bear Plunge",
+      "venue": "Matthews Beach Park, Seattle",
+      "why": "The lake version, with a separate early dip for kids.",
+      "tickets": "Free",
+      "url": "https://seattlenotes.com/seattle-polar-bear-plunge-2027/",
+      "direct": true
+    },
+    {
+      "id": "golden-gardens-plunge",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "Check listing for time",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Golden Gardens Polar Plunge",
+      "venue": "Golden Gardens Park, Ballard",
+      "why": "The New Year's plunge closest to home.",
+      "tickets": "Check listing",
+      "url": "https://www.facebook.com/events/golden-gardens-beach/polar-plunge-golden-gardens/25458714770406516/",
+      "direct": true
+    },
+    {
+      "id": "resolution-run-2027",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "10:30 AM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Resolution Run 5K and Polar Bear Dive",
+      "venue": "Magnuson Park, Seattle",
+      "why": "Run or walk a 5K, then jump in if you're still warm.",
+      "tickets": "Check listing",
+      "url": "https://clubnorthwest.org/resorun",
+      "direct": true
+    },
+    {
+      "id": "wildlanterns-jan",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "time": "4:00–9:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "WildLanterns",
+      "venue": "Woodland Park Zoo, Phinney Ridge",
+      "why": "Glowing lantern scenes along the zoo's winter paths.",
+      "tickets": "Check tickets",
+      "url": "https://zoo.org/wildlanterns/",
+      "direct": true
+    },
+    {
       "id": "alki-polar-plunge-2027",
       "dates": [
         "2027-01-01"
@@ -766,7 +1159,7 @@
       "venue": "Gene Coulon Park, Renton",
       "why": "A New Year's lake plunge followed by a second dip at the aquatic center.",
       "tickets": "Check listing",
-      "url": "https://www.zevago.app/events/polar-bear-double-dip-2027-renton-coulon-park-and-henry-mose-yim56",
+      "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events/Recreation-Events-Calendar/Polar-Bear-Double-Dip",
       "direct": true
     },
     {
@@ -782,6 +1175,101 @@
       "why": "A low-key New Year's Day set beside a great bookstore.",
       "tickets": "Check venue",
       "url": "https://www.earshot.org/event/lc-trio/",
+      "direct": true
+    },
+    {
+      "id": "point-defiance-plunge",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "10:00 AM–1:00 PM (kids 11:30)",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Tacoma Polar Plunge",
+      "venue": "Point Defiance Marina, Tacoma",
+      "why": "A New Year's dip on the Tacoma waterfront.",
+      "tickets": "Check listing",
+      "url": "https://www.parkstacoma.gov/event/polar-plunge/",
+      "direct": true
+    },
+    {
+      "id": "shorelights-2026",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "time": "Evenings until 9:00 PM",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "ShoreLights",
+      "venue": "Park at Town Center, Shoreline",
+      "why": "The last two nights of a free walk-through light display.",
+      "tickets": "Free",
+      "url": "https://www.destinationshoreline.com/shorelights",
+      "direct": true
+    },
+    {
+      "id": "zoolights-tacoma",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "4:30–10:00 PM",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Zoolights",
+      "venue": "Point Defiance Zoo, Tacoma",
+      "why": "The final weekend of a two-million-light display.",
+      "tickets": "Check tickets",
+      "url": "https://www.pdza.org/event/zoolights/",
+      "direct": true
+    },
+    {
+      "id": "clam-lights-renton",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "4:00–9:00 PM",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Clam Lights",
+      "venue": "Gene Coulon Park, Renton",
+      "why": "Free lakeside lights in their last weekend.",
+      "tickets": "Free",
+      "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Events-calendar/Events-Calendar/Clam-Lights",
+      "direct": true
+    },
+    {
+      "id": "patterson-kurt-lindsay",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "6:00–8:00 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "Kurt Lindsay at Patterson Cellars",
+      "venue": "Patterson Cellars, Hollywood Hill, Woodinville",
+      "why": "Live music and wine for a slow New Year's Day.",
+      "tickets": "Check venue",
+      "url": "https://pattersoncellarswine.squarespace.com/events",
+      "direct": true
+    },
+    {
+      "id": "obelisco-tyler-mcginnis",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "7:00 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "Tyler McGinnis at Obelisco",
+      "venue": "Obelisco Estate Winery, Woodinville",
+      "why": "A winery that stays open late for live music on Fridays.",
+      "tickets": "Check venue",
+      "url": "https://www.eventbrite.com/e/2007026842313",
       "direct": true
     },
     {
@@ -876,6 +1364,82 @@
       "direct": true
     },
     {
+      "id": "elysian-escape-the-winter",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "12:00–2:00 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Paint and Sip: Escape the Winter",
+      "venue": "Elysian Brewing, Capitol Hill",
+      "why": "A guided painting session inside the brewery, with the full bar and food menu.",
+      "tickets": "$35",
+      "url": "https://wa.stirupthepaint.com/event/escape-the-winter-in-person-paint-and-sip-event-saturday-12-noon-at-elysian-brewing-capitol-hill-full-bar-and-food-menu-with-master-artist-caitlin-larson/",
+      "direct": true
+    },
+    {
+      "id": "silversmithing-level-1",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "11:00 AM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Silversmithing Level 1: Meet the Butane Torch",
+      "venue": "NW Rockhounds, 9804 Lake City Way NE, Seattle",
+      "why": "A first go with the torch for anyone curious about making jewelry.",
+      "tickets": "$60",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "reubens-na-beer-mile",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "11:00 AM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Party On NA Beer Mile",
+      "venue": "Reuben's Brews Taproom, 5010 14th Ave NW, Ballard",
+      "why": "Four quarter-mile laps with a non-alcoholic beer before each one.",
+      "tickets": "Free; $10 shirt optional",
+      "url": "https://www.thebrewsite.com/reubens-brews-party-on-na-beer-mile-returns-saturday-january-2/",
+      "direct": true
+    },
+    {
+      "id": "let-there-be-light",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "12:00–6:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Let There Be Light",
+      "venue": "Coliseum Building, 500 Pike St, Downtown",
+      "why": "Opening weekend of a free art show in a historic downtown theater.",
+      "tickets": "Free",
+      "url": "https://conruartfoundation.org/coliseum-of-art/let-there-be-light",
+      "direct": true
+    },
+    {
+      "id": "free-paramount-tour",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "10:00 AM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Free Paramount Theatre Tour",
+      "venue": "Paramount Theatre, Downtown",
+      "why": "A look around the historic theater without buying a show ticket.",
+      "tickets": "Free",
+      "url": "https://www.stgpresents.org/events/free-paramount-tour/",
+      "direct": true
+    },
+    {
       "id": "zamor-liszt-bellevue",
       "dates": [
         "2027-01-02"
@@ -903,6 +1467,36 @@
       "why": "The Gander, Newfoundland musical in a downtown Everett theater.",
       "tickets": "Check box office",
       "url": "https://aroundseattle.events/events/come-from-away-20270102",
+      "direct": true
+    },
+    {
+      "id": "love-that-red-winter-sun",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "2:00 PM",
+      "area": "eastside-nearby",
+      "category": "class",
+      "title": "Paint and Sip: Winter Sun",
+      "venue": "Love That Red Winery, Woodinville",
+      "why": "A relaxed painting session among the warehouse tasting rooms.",
+      "tickets": "Check listing",
+      "url": "https://www.eventbrite.com/d/wa--everett/paint-and-sip/",
+      "direct": false
+    },
+    {
+      "id": "patterson-ian-skavdahl",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "6:00–8:00 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "Ian Skavdahl at Patterson Cellars",
+      "venue": "Patterson Cellars, Hollywood Hill, Woodinville",
+      "why": "A Saturday-evening set in the tasting room.",
+      "tickets": "Check venue",
+      "url": "https://pattersoncellarswine.squarespace.com/events",
       "direct": true
     },
     {
@@ -966,6 +1560,81 @@
       "direct": true
     },
     {
+      "id": "great-notion-pasta-jan3",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "6:00 PM",
+      "area": "easy-hop",
+      "category": "tasting",
+      "title": "Pasta Making with Chef Tissany (January)",
+      "venue": "Great Notion Brewing, Georgetown",
+      "why": "Fresh pasta from scratch, with beer close by.",
+      "tickets": "About $73",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "embroidery-upcycle",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "2:00 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Upcycle Your Clothing with Hand Embroidery",
+      "venue": "Ugly Baby's Workshop, Seattle",
+      "why": "Give an old favorite a second life with a few stitches.",
+      "tickets": "$70",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "blue-moon-art-craft",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "5:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Art and Crafts Night with Rosa",
+      "venue": "Blue Moon Tavern, U District",
+      "why": "An easygoing drawing and craft night at a landmark tavern.",
+      "tickets": "Check venue",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "intro-machine-knitting",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "9:30 AM–1:00 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Intro to Machine Knitting",
+      "venue": "Ballard (address on the listing)",
+      "why": "A half-day introduction to knitting by machine.",
+      "tickets": "Check listing",
+      "url": "https://www.visitballard.com/event/intro-to-machine-knitting-2/2027-01-03/",
+      "direct": true
+    },
+    {
+      "id": "jazz-vespers-tabor",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "6:00–8:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Seattle Jazz Vespers: Jacqueline Tabor Quintet",
+      "venue": "Seattle First Baptist, First Hill",
+      "why": "A free Sunday-evening jazz concert in a grand old church.",
+      "tickets": "Free",
+      "url": "https://www.facebook.com/events/1080846637692130",
+      "direct": true
+    },
+    {
       "id": "ws-farmers-market-jan3",
       "dates": [
         "2027-01-03"
@@ -979,6 +1648,21 @@
       "tickets": "Free entry",
       "url": "https://seattlefarmersmarkets.org/wsfm",
       "direct": true
+    },
+    {
+      "id": "pizzeria-22-vision-board",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "5:00 PM",
+      "area": "west-seattle",
+      "category": "class",
+      "title": "2027 Vision Board Night",
+      "venue": "Pizzeria 22, West Seattle",
+      "why": "Plan your year with scissors, magazines and pizza nearby.",
+      "tickets": "About $18",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
     },
     {
       "id": "cafe-classics-kirkland",
@@ -1009,6 +1693,51 @@
       "tickets": "Check listing",
       "url": "https://www.schack.org/classes-workshops-events",
       "direct": false
+    },
+    {
+      "id": "tapster-deer-in-winter",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "1:00–3:00 PM",
+      "area": "eastside-nearby",
+      "category": "class",
+      "title": "Paint and Sip: Deer in Winter",
+      "venue": "Tapster, Bellevue",
+      "why": "A Sunday-afternoon painting session at a taproom. Ages 21+.",
+      "tickets": "$35",
+      "url": "https://wa.stirupthepaint.com/event/deer-in-winter-in-person-paint-and-sip-event-sunday-100-p-m-at-tapster-bellevue-with-master-artist-brooklyn-21-and-over/",
+      "direct": true
+    },
+    {
+      "id": "tapster-paint-your-pet",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "5:00–7:00 PM",
+      "area": "eastside-nearby",
+      "category": "class",
+      "title": "Paint Your Pet",
+      "venue": "Tapster, Bellevue",
+      "why": "Turn a photo of your pet into a painting on a backlit canvas.",
+      "tickets": "$45",
+      "url": "https://wa.stirupthepaint.com/event/new-paint-your-pet-event-watch-your-photo-light-up-on-canvas-create-a-stunning-masterpiece/",
+      "direct": true
+    },
+    {
+      "id": "425-howard-mack",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "3:30–5:30 PM",
+      "area": "eastside-nearby",
+      "category": "tasting",
+      "title": "Howard Mack at 425 Cellars",
+      "venue": "425 Cellars, Woodinville",
+      "why": "An early Sunday set in a tasting room.",
+      "tickets": "Wine purchase required",
+      "url": "https://425cellars.com/event/live-music-with-howard-mack-january-3-2027/",
+      "direct": true
     },
     {
       "id": "mo-jam-jan4",
@@ -1054,6 +1783,36 @@
       "tickets": "$20–$25",
       "url": "https://www.earshot.org/event/guilhem-fourty-quartet/",
       "direct": true
+    },
+    {
+      "id": "chai-blending",
+      "dates": [
+        "2027-01-05"
+      ],
+      "time": "6:00 PM",
+      "area": "easy-hop",
+      "category": "tasting",
+      "title": "Chai Blending Workshop",
+      "venue": "Friday Afternoon Tea, Wallingford",
+      "why": "Blend your own chai at a neighborhood tea shop.",
+      "tickets": "About $76",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
+    },
+    {
+      "id": "junk-journal-night-cafe",
+      "dates": [
+        "2027-01-05"
+      ],
+      "time": "6:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Junk Journal at Night Cafe",
+      "venue": "Asylum Collective, Seattle",
+      "why": "Cut, paste and scrapbook at a late-night café.",
+      "tickets": "Free to about $13",
+      "url": "https://oazis.app/en/whats-on/seattle/workshops",
+      "direct": false
     },
     {
       "id": "kenyon-pocket-sessions-jan",
