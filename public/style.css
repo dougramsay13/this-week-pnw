@@ -523,3 +523,4 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--teal); outline-
   .filter-group { flex-wrap: nowrap; overflow-x: auto; margin-right: -16px; padding-bottom: 4px; }
   .filter-group .pill { flex: none; }
 }
+button, input { font-family: inherit; }

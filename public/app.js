@@ -68,7 +68,7 @@ function render() {
   $("topPicks").hidden = !picks.length;
   $("topPicksGrid").innerHTML = picks.map(ev => `<div class="top-pick-card"><div><p class="top-pick-title">${esc(ev.title)}</p><div class="top-pick-meta">${esc(daysText(ev))} · ${esc(ev.time)}<br>${esc(ev.venue)}</div></div><div class="top-pick-actions"><button type="button" class="btn-sm" data-jump="${ev.id}">See details</button>${star(ev, true)}</div></div>`).join("");
 
-  const dayOpts = [["all", "All 7 days"], ...week.map(d => [d, d <= addDays(today, 1) ? dayName(d) : fmt(d, { weekday: "short", day: "numeric" })])];
+  const dayOpts = [["all", "All 7 days"], ...week.map(d => [d, d <= addDays(today, 1) ? dayName(d) : `${fmt(d, { weekday: "short" })} ${+d.slice(8)}`])];
   dayOpts.push(["weekend", "Weekend (Fri–Sun)"]);
   pills("dayFilters", "day", "Day", dayOpts, onDay);
   pills("areaFilters", "area", "Area", [["all", "All areas"], ...Object.entries(AREAS)], (e, k) => k === "all" || e.area === k);
