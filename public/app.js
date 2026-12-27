@@ -1,130 +1,169 @@
 "use strict";
 const AREAS = {
-  "easy-hop": "Easy Hop from Ballard",
-  "west-seattle": "West Seattle & South",
-  "eastside-nearby": "Eastside & Nearby",
-  "day-trip": "Day Trip (1–2 hrs)"
+  "easy-hop": ["Close to Ballard", "10–25 min"],
+  "west-seattle": ["West Seattle", "20–35 min"],
+  "eastside-nearby": ["Eastside & nearby", "30–60 min"],
+  "day-trip": ["Day trips", "1–2 hours"]
 };
-const BADGE = { "easy-hop": "easy-hop", "west-seattle": "west-seattle", "eastside-nearby": "worth-drive", "day-trip": "day-trip" };
-const CATS = { music: "🎵 Music", show: "🎭 Shows & Comedy", "class": "🎨 Classes", market: "🛍️ Markets", tasting: "🍷 Food & Drink", community: "🌲 Community & Outdoors" };
+const CATS = {
+  music: ["Music", '<path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>'],
+  show: ["Shows and comedy", '<path d="M4 5h16v7a8 8 0 0 1-16 0z"/><path d="M8.5 9.5h.01M15.5 9.5h.01M9 13.5c1.8 1.8 4.2 1.8 6 0"/>'],
+  "class": ["Classes and talks", '<path d="m4 20 1-4L16 5l3 3L8 19z"/><path d="m14 7 3 3"/>'],
+  market: ["Markets", '<path d="M5 9h14l-1 11H6z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/>'],
+  tasting: ["Food and drink", '<path d="M7 3h10l-.6 6a4.4 4.4 0 0 1-8.8 0zM12 13.5V20M8.5 20.5h7"/>'],
+  community: ["Community and outdoors", '<path d="m12 3 5 7h-3l4 6H6l4-6H7zM12 16v5"/>']
+};
 const STORE = "this_week_pnw_saved_v1";
+const MARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // Dates are plain YYYY-MM-DD strings in Pacific Time, so they sort and compare correctly.
-function pacificToday() {
-  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" })
+function pacificNow() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZoneName: "short" })
     .formatToParts(new Date()).map(x => [x.type, x.value]));
-  return `${p.year}-${p.month}-${p.day}`;
+  return { date: `${p.year}-${p.month}-${p.day}`, hour: +p.hour + p.minute / 60, dst: p.timeZoneName === "PDT" };
 }
-const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
-const fmt = (iso, o) => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", ...o }).format(new Date(iso + "T12:00:00Z"));
+const noon = iso => new Date(iso + "T12:00:00Z");
+const addDays = (iso, n) => { const d = noon(iso); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const fmt = (iso, o) => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", ...o }).format(noon(iso));
 
 let data, today, week, events = [];
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem(STORE) || "[]")); } catch (e) {}
-const state = { day: "all", area: "all", cat: "all", saved: false, q: "" };
+const state = { day: "all", area: "all", cat: "all", q: "" };
 
 const persist = () => { try { localStorage.setItem(STORE, JSON.stringify([...saved])); } catch (e) {} };
-const dayName = iso => iso === today ? "Today" : iso === addDays(today, 1) ? "Tomorrow" : fmt(iso, { weekday: "short" });
-const isWeekend = iso => [5, 6, 0].includes(new Date(iso + "T12:00:00Z").getUTCDay());
+const near = iso => iso === today ? "Today" : iso === addDays(today, 1) ? "Tomorrow" : "";
+const isWeekend = iso => [5, 6, 0].includes(noon(iso).getUTCDay());
 const onDay = (ev, d) => d === "all" || ev.days.some(x => d === "weekend" ? isWeekend(x) : x === d);
-const daysText = ev => ev.days.map(d => fmt(d, { weekday: "short", month: "short", day: "numeric" })).join(", ");
+const daysText = ev => ev.days.length > 3
+  ? `${fmt(ev.days[0], { weekday: "short", month: "short", day: "numeric" })} to ${fmt(ev.days.at(-1), { weekday: "short", month: "short", day: "numeric" })}`
+  : ev.days.map(d => fmt(d, { weekday: "short", month: "short", day: "numeric" })).join(", ");
 const savedEvents = () => events.filter(e => saved.has(e.id));
+const plural = n => `${n} ${n === 1 ? "event" : "events"}`;
 
 function matches(ev, skip) {
   if (skip !== "day" && !onDay(ev, state.day)) return false;
   if (skip !== "area" && state.area !== "all" && ev.area !== state.area) return false;
   if (skip !== "cat" && state.cat !== "all" && ev.category !== state.cat) return false;
-  if (state.saved && !saved.has(ev.id)) return false;
   const q = state.q.trim().toLowerCase();
   return !q || [ev.title, ev.venue, ev.why, ev.tickets].join(" ").toLowerCase().includes(q);
 }
+const count = (key, test) => events.filter(e => matches(e, key) && test(e)).length;
+const save = ev => { const on = saved.has(ev.id); return `<button type="button" class="save" data-save="${ev.id}" aria-pressed="${on}" aria-label="Save ${esc(ev.title)}">${MARK}</button>`; };
+const link = ev => `<a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">${esc(ev.title)}</a>`;
 
-function pills(el, key, label, opts, test) {
-  $(el).innerHTML = `<span class="filter-label">${label}</span>` + opts.map(([k, text]) => {
-    const n = events.filter(e => matches(e, key) && test(e, k)).length;
-    const on = state[key] === k;
-    return `<button type="button" class="pill ${on ? "active" : ""}" aria-pressed="${on}" ${key === "area" && k !== "all" ? `data-tier="${BADGE[k]}"` : ""} data-key="${key}" data-val="${k}">${esc(text)} <span class="count">(${n})</span></button>`;
-  }).join("");
-}
-
-const star = (ev, text) => { const on = saved.has(ev.id); return `<button type="button" class="btn-sm btn-star ${on ? "starred" : ""}" data-star="${ev.id}" aria-pressed="${on}" aria-label="${on ? "Remove from" : "Save to"} shortlist: ${esc(ev.title)}">${on ? "★" : "☆"}${text ? (on ? " Saved" : " Save") : ""}</button>`; };
-
-function card(ev) {
-  const badges = ev.days.map(d => `<span class="badge ${d === today ? "badge-today" : d === addDays(today, 1) ? "badge-tomorrow" : "badge-day"}">${dayName(d)}</span>`).join("");
-  return `<article class="card" id="card-${ev.id}">
-    <div class="badges">${badges}<span class="badge badge-${BADGE[ev.area]}">${esc(AREAS[ev.area])}</span><span class="badge badge-cat">${CATS[ev.category]}</span>${ev.direct ? "" : '<span class="badge badge-confirm">Confirm details</span>'}</div>
-    <h3 class="card-title"><a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">${esc(ev.title)}</a></h3>
-    <div class="card-when">${esc(ev.time)}</div>
-    <div class="card-venue">${esc(ev.venue)}</div>
-    <p class="card-why">${esc(ev.why)}</p>
-    <div class="card-footer"><span class="ticket-pill">${esc(ev.tickets)}</span><div class="btn-row"><button type="button" class="btn-sm" data-copy="${esc(ev.venue)}">Copy venue</button>${star(ev)}</div></div>
-  </article>`;
+function row(ev, day) {
+  const also = ev.days.filter(d => d !== day);
+  const map = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(ev.venue + (/seattle/i.test(ev.venue) ? "" : ", WA"));
+  return `<li class="event" id="event-${ev.id}" data-area="${ev.area}">
+    <div class="icon"><svg viewBox="0 0 24 24" role="img" aria-label="${CATS[ev.category][0]}">${CATS[ev.category][1]}</svg></div>
+    <div><h3>${link(ev)}</h3>
+      <p class="time">${esc(ev.time === "Check venue" ? "Check venue for time" : ev.time)}</p>
+      <p class="place"><a href="${esc(map)}" target="_blank" rel="noopener noreferrer" aria-label="Map: ${esc(ev.venue)}">${esc(ev.venue)}</a></p>
+      <p class="why">${esc(ev.why)}</p>
+    </div>${save(ev)}
+    <div class="facts"><span class="price">${esc(ev.tickets === "Check venue" ? "Check venue for price" : ev.tickets)}</span><span class="in">${esc(AREAS[ev.area][0])}</span>${also.length ? `<span>${also.length > 3 ? `On ${also.length} other days` : "Also " + also.map(d => fmt(d, { weekday: "short" })).join(", ")}</span>` : ""}${ev.direct ? "" : '<span class="check">Confirm details</span>'}</div></li>`;
 }
 
 function render() {
+  $("days").innerHTML = week.map(d => `<button type="button" class="day" data-day="${d}" aria-pressed="${state.day === d}" aria-label="${near(d) ? near(d) + ", " : ""}${fmt(d, { weekday: "long", month: "long", day: "numeric" })}, ${plural(count("day", e => onDay(e, d)))}"><span>${d === today ? "Today" : fmt(d, { weekday: "short" })}</span><b>${+d.slice(8)}</b></button>`).join("");
+  $("spans").innerHTML = [["all", "Whole week"], ["weekend", "Fri to Sun"]].map(([k, t]) => `<button type="button" class="span" data-day="${k}" aria-pressed="${state.day === k}">${t}</button>`).join("");
+
   const picks = data.topPicks.map(id => events.find(e => e.id === id)).filter(Boolean).slice(0, 3);
-  $("topPicks").hidden = !picks.length;
-  $("topPicksGrid").innerHTML = picks.map(ev => `<div class="top-pick-card"><div><p class="top-pick-title">${esc(ev.title)}</p><div class="top-pick-meta">${esc(daysText(ev))} · ${esc(ev.time)}<br>${esc(ev.venue)}</div></div><div class="top-pick-actions"><button type="button" class="btn-sm" data-jump="${ev.id}">See details</button>${star(ev, true)}</div></div>`).join("");
+  $("picks").hidden = !picks.length;
+  $("picksList").innerHTML = picks.map(ev => `<article class="pick" data-area="${ev.area}"><p class="when">${near(ev.days[0]) || fmt(ev.days[0], { weekday: "long", month: "short", day: "numeric" })}<br>${esc(ev.time)}</p><h3><a href="#event-${ev.id}" data-find="${ev.id}">${esc(ev.title)}</a></h3><p class="where">${esc(ev.venue)}</p>${save(ev)}</article>`).join("");
 
-  const dayOpts = [["all", "All 7 days"], ...week.map(d => [d, d <= addDays(today, 1) ? dayName(d) : `${fmt(d, { weekday: "short" })} ${+d.slice(8)}`])];
-  dayOpts.push(["weekend", "Weekend (Fri–Sun)"]);
-  pills("dayFilters", "day", "Day", dayOpts, onDay);
-  pills("areaFilters", "area", "Area", [["all", "All areas"], ...Object.entries(AREAS)], (e, k) => k === "all" || e.area === k);
-  pills("catFilters", "cat", "Type", [["all", "All types"], ...Object.entries(CATS)], (e, k) => k === "all" || e.category === k);
-  $("savedOnlyBtn").classList.toggle("active", state.saved);
-  $("savedOnlyBtn").setAttribute("aria-pressed", state.saved);
-  $("shortlistCount").textContent = savedEvents().length;
+  $("areas").innerHTML = Object.entries(AREAS).map(([k, [name, drive]]) => `<button type="button" class="area" data-area="${k}" data-pick-area aria-pressed="${state.area === k}"><b>${esc(name)}</b><span>${drive}, ${plural(count("area", e => e.area === k))}</span></button>`).join("");
+  $("cat").innerHTML = `<option value="all">Any type of event</option>` + Object.entries(CATS).map(([k, [name]]) => { const n = count("cat", e => e.category === k); return `<option value="${k}" ${n || state.cat === k ? "" : "disabled"}>${name} (${n})</option>`; }).join("");
+  $("cat").value = state.cat;
 
-  // Group each event under the first day it matches.
+  // Each event sits under the first day it matches.
   const list = events.filter(e => matches(e));
-  const first = e => e.days.find(d => state.day === "all" || (state.day === "weekend" ? isWeekend(d) : d === state.day));
-  $("cards").innerHTML = week.map(d => {
+  const first = e => e.days.find(d => onDay({ days: [d] }, state.day));
+  $("count").textContent = plural(list.length) + (state.day === "all" ? " this week" : state.day === "weekend" ? " Friday to Sunday" : ` on ${fmt(state.day, { weekday: "long" })}`);
+  $("clear").hidden = state.day === "all" && state.area === "all" && state.cat === "all" && !state.q;
+  $("agenda").innerHTML = week.map(d => {
     const g = list.filter(e => first(e) === d);
-    return g.length ? `<h2 class="day-heading">${d <= addDays(today, 1) ? dayName(d) + ", " : ""}${fmt(d, { weekday: "long", month: "long", day: "numeric" })}<span>${g.length} ${g.length === 1 ? "event" : "events"}</span></h2>` + g.map(card).join("") : "";
-  }).join("") || '<div class="empty-state">Nothing matches those filters. Press Reset to see the whole week.</div>';
-
-  $("drawerBody").innerHTML = savedEvents().map(ev => `<div class="shortlist-item"><div><strong>${esc(ev.title)}</strong><div class="card-venue">${esc(daysText(ev))} · ${esc(ev.time)}<br>${esc(ev.venue)}</div></div><button type="button" class="btn-sm" data-star="${ev.id}">Remove</button></div>`).join("") || '<p class="card-venue">Tap the star on any event to save it here. Saved events stay on this device.</p>';
+    return g.length ? `<section class="group"><div class="date"><h2>${near(d) || fmt(d, { weekday: "long" })}</h2><span>${near(d) ? fmt(d, { weekday: "short" }) + ", " : ""}${fmt(d, { month: "short", day: "numeric" })}</span></div><ul class="list">${g.map(e => row(e, d)).join("")}</ul></section>` : "";
+  }).join("") || '<div class="empty"><p>Nothing matches yet. Try another day or a wider area.</p><button type="button" class="text-btn" data-clear>Clear filters</button></div>';
+  renderSaved();
 }
-
-async function copy(text, btn) {
-  const old = btn.textContent;
-  try { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; } catch (e) { btn.textContent = "Couldn't copy"; }
-  setTimeout(() => { btn.textContent = old; }, 1400);
+function renderSaved() {
+  const s = savedEvents();
+  $("savedCount").textContent = s.length;
+  $("savedFoot").hidden = !s.length;
+  $("savedList").innerHTML = s.map(ev => `<div class="sheet-item"><div>${link(ev)}<br><strong>${esc(daysText(ev))}</strong><br>${esc(ev.time)}<br>${esc(ev.venue)}</div>${save(ev)}</div>`).join("") || "<p>Tap the bookmark on any event to keep it here. Your list stays on this device.</p>";
 }
-function reset() { Object.assign(state, { day: "all", area: "all", cat: "all", saved: false, q: "" }); $("searchInput").value = ""; }
+function clearFilters() { Object.assign(state, { day: "all", area: "all", cat: "all", q: "" }); $("q").value = ""; render(); }
+const stuckTop = () => parseFloat(getComputedStyle($("week")).top) || 0;
+const smooth = () => matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
 
 document.addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  if (b.dataset.key) { state[b.dataset.key] = b.dataset.val; render(); document.querySelector(`[data-key="${b.dataset.key}"][data-val="${b.dataset.val}"]`)?.focus({ preventScroll: true }); }
-  else if (b.dataset.star) { const id = b.dataset.star; saved.has(id) ? saved.delete(id) : saved.add(id); persist(); render(); }
-  else if (b.dataset.copy) copy(b.dataset.copy, b);
-  else if (b.dataset.jump) { reset(); render(); const c = $("card-" + b.dataset.jump); c.scrollIntoView({ behavior: "smooth", block: "center" }); c.classList.add("highlight"); setTimeout(() => c.classList.remove("highlight"), 1800); }
+  const b = e.target.closest("button, [data-find]"); if (!b) return;
+  const d = b.dataset;
+  if (d.day) {
+    state.day = state.day === d.day ? "all" : d.day; render();
+    document.querySelector(`button[data-day="${d.day}"]`).focus({ preventScroll: true });
+    // When the week bar is stuck to the top, bring the new results into view.
+    const bar = $("week").getBoundingClientRect(), top = $("agenda").getBoundingClientRect().top;
+    if (scrollY > $("agenda").offsetTop - innerHeight * .6) scrollTo({ top: scrollY + top - bar.height + Math.max(0, -stuckTop()) - 14, behavior: smooth() });
+  } else if ("pickArea" in d) { state.area = state.area === d.area ? "all" : d.area; render(); document.querySelector(`[data-pick-area][data-area="${d.area}"]`).focus({ preventScroll: true }); }
+  else if (d.save) {
+    saved.has(d.save) ? saved.delete(d.save) : saved.add(d.save); persist();
+    const on = saved.has(d.save);
+    document.querySelectorAll(`main [data-save="${d.save}"]`).forEach(x => x.setAttribute("aria-pressed", on));
+    renderSaved(); if ($("saved").open) $("closeSaved").focus();
+  } else if (d.find) {
+    e.preventDefault(); clearFilters();
+    const c = $("event-" + d.find); c.style.scrollMarginTop = $("week").offsetHeight + stuckTop() + 16 + "px";
+    c.scrollIntoView({ behavior: smooth(), block: "start" }); c.classList.add("found"); setTimeout(() => c.classList.remove("found"), 1900);
+    c.querySelector("a").focus({ preventScroll: true });
+  } else if ("clear" in d) clearFilters();
 });
-$("searchInput").addEventListener("input", e => { state.q = e.target.value; render(); });
-$("savedOnlyBtn").onclick = () => { state.saved = !state.saved; render(); };
-$("resetBtn").onclick = () => { reset(); render(); };
-const drawer = open => { $("backdrop").classList.toggle("open", open); $(open ? "closeDrawerBtn" : "openDrawerBtn").focus(); };
-$("openDrawerBtn").onclick = () => drawer(true);
-$("closeDrawerBtn").onclick = () => drawer(false);
-$("backdrop").onclick = e => { if (e.target === $("backdrop")) drawer(false); };
-document.addEventListener("keydown", e => { if (e.key === "Escape" && $("backdrop").classList.contains("open")) drawer(false); });
-$("copyBtn").onclick = e => { const s = savedEvents(); if (s.length) copy("This Week PNW shortlist\n\n" + s.map(v => `- ${v.title} | ${daysText(v)}, ${v.time} | ${v.venue} (${v.tickets})\n  ${v.url}`).join("\n"), e.currentTarget); };
-$("clearBtn").onclick = () => { savedEvents().forEach(v => saved.delete(v.id)); persist(); render(); };
+$("clear").onclick = clearFilters;
+$("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+$("cat").onchange = e => { state.cat = e.target.value; render(); };
+$("openSaved").onclick = () => $("saved").showModal();
+$("closeSaved").onclick = () => $("saved").close();
+$("saved").onclick = e => { if (e.target === $("saved")) $("saved").close(); };
+$("clearSaved").onclick = () => { savedEvents().forEach(v => saved.delete(v.id)); persist(); render(); };
+const canShare = !!navigator.share && matchMedia("(pointer: coarse)").matches;
+$("share").textContent = canShare ? "Share list" : "Copy list";
+$("share").onclick = async e => {
+  const b = e.currentTarget, text = "This Week PNW\n\n" + savedEvents().map(v => `${v.title}\n${daysText(v)}, ${v.time}\n${v.venue} (${v.tickets})\n${v.url}`).join("\n\n");
+  if (canShare) { try { await navigator.share({ text }); } catch (err) {} return; }
+  try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; } catch (err) { b.textContent = "Couldn't copy"; }
+  setTimeout(() => { b.textContent = "Copy list"; }, 1600);
+};
 
+// Match the header sky to the real sunrise and sunset in Seattle (within a few minutes).
+function setSky({ date, hour, dst }) {
+  const n = Math.round((noon(date) - Date.UTC(+date.slice(0, 4), 0, 0, 12)) / 864e5);
+  const decl = -23.44 * Math.cos(2 * Math.PI * (n + 10) / 365) * Math.PI / 180;
+  const half = Math.acos(-Math.tan(47.67 * Math.PI / 180) * Math.tan(decl)) * 12 / Math.PI;
+  const mid = 12.15 + (dst ? 1 : 0), rise = mid - half, set = mid + half;
+  document.body.dataset.sky = hour < rise - .8 || hour > set + .8 ? "night" : hour < rise + 1 ? "dawn" : hour > set - 1.25 ? "sunset" : "day";
+}
+// Minutes after midnight for the first time mentioned, so each day reads in order. Unknown times go last.
+function startOf(ev) {
+  const m = ev.time.match(/(\d{1,2}):(\d{2})/); if (!m) return 9999;
+  const half = ev.time.slice(m.index).match(/[AP]M/);
+  return (m[1] % 12) * 60 + +m[2] + (half && half[0] === "PM" ? 720 : 0);
+}
 function setWindow() {
-  today = pacificToday();
+  const now = pacificNow(); today = now.date; setSky(now);
   week = Array.from({ length: 7 }, (_, i) => addDays(today, i));
-  events = data.events.map(e => ({ ...e, days: e.dates.filter(d => week.includes(d)) })).filter(e => e.days.length && /^https:\/\//.test(e.url));
-  $("windowLabel").textContent = `${fmt(week[0], { weekday: "short", month: "short", day: "numeric" })} – ${fmt(week[6], { weekday: "short", month: "short", day: "numeric", year: "numeric" })}`;
+  events = data.events.slice().sort((a, b) => startOf(a) - startOf(b)).map(e => ({ ...e, days: e.dates.filter(d => week.includes(d)) })).filter(e => e.days.length && /^https:\/\//.test(e.url));
   const short = data.coversThrough < week[6];
   $("notice").hidden = !short;
-  if (short) $("notice").textContent = `This board has only been researched through ${fmt(data.coversThrough, { weekday: "long", month: "long", day: "numeric" })}, so later days may look empty until the next refresh.`;
-  $("foot").textContent = `Last researched ${fmt(data.updated, { weekday: "long", month: "long", day: "numeric" })}. Times, prices and availability change, so check the event link before you go.`;
-  if (state.day !== "all" && state.day !== "weekend" && !week.includes(state.day)) state.day = "all";
+  if (short) $("notice").textContent = `Events are only in through ${fmt(data.coversThrough, { weekday: "long", month: "long", day: "numeric" })} so far. Later days fill in with the next update.`;
+  $("foot").textContent = `Updated ${fmt(data.updated, { weekday: "long", month: "long", day: "numeric" })}. Times and prices change, so check the event's page before you go.`;
+  if (!["all", "weekend"].includes(state.day) && !week.includes(state.day)) state.day = "all";
   render();
 }
+setSky(pacificNow());
 fetch("events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { data = d; setWindow(); document.addEventListener("visibilitychange", () => { if (!document.hidden && pacificToday() !== today) setWindow(); }); })
-  .catch(() => { $("cards").innerHTML = '<div class="empty-state">The events didn\'t load. Refresh the page to try again.</div>'; });
+  .then(d => { data = d; setWindow(); document.addEventListener("visibilitychange", () => { if (document.hidden) return; const n = pacificNow(); n.date !== today ? setWindow() : setSky(n); }); })
+  .catch(() => { $("agenda").innerHTML = '<div class="empty"><p>The events didn\'t load. Check your connection, then refresh the page.</p></div>'; });
