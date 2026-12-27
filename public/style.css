@@ -1,0 +1,525 @@
+ :root {
+ --slate-900: #0F172A;
+ --slate-800: #1E293B;
+ --slate-600: #475569;
+ --slate-500: #64748B;
+ --slate-200: #E2E8F0;
+ --mist-bg: #F8FAFC;
+ --card-bg: #FFFFFF;
+ --teal: #0F766E;
+ --teal-soft: #CCFBF1;
+ --sound: #0369A1;
+ --sound-soft: #E0F2FE;
+ --amber: #B45309;
+ --amber-soft: #FEF3C7;
+ --amber-tint: #FFFBEB;
+ --amber-border: #FDE68A;
+ --coral: #E11D48;
+ --coral-soft: #FFE4E6;
+ --indigo: #4338CA;
+ --indigo-soft: #EEF2FF;
+ }
+
+ * {
+ box-sizing: border-box;
+ }
+
+ body {
+ margin: 0;
+ background-color: var(--mist-bg);
+ color: var(--slate-800);
+ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+ line-height: 1.45;
+ padding-bottom: 56px;
+ }
+
+ a {
+ color: inherit;
+ }
+
+ /* 1. Dark Slate Top Banner */
+ .hero {
+ background-color: var(--slate-900);
+ color: #FFFFFF;
+ padding: 24px 20px;
+ border-bottom: 3px solid var(--teal);
+ }
+
+ .hero-inner {
+ max-width: 1120px;
+ margin: 0 auto;
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ justify-content: space-between;
+ gap: 16px;
+ }
+
+ .eyebrow {
+ font-size: 11px;
+ font-weight: 700;
+ letter-spacing: 0.1em;
+ text-transform: uppercase;
+ color: var(--teal-soft);
+ margin-bottom: 4px;
+ }
+
+ .hero h1 {
+ margin: 0;
+ font-size: 26px;
+ font-weight: 800;
+ letter-spacing: -0.02em;
+ }
+
+ .hero-dates {
+ margin-top: 4px;
+ font-size: 14px;
+ color: #CBD5E1;
+ }
+
+ .shortlist-trigger {
+ background-color: var(--coral);
+ color: #FFFFFF;
+ border: none;
+ border-radius: 999px;
+ padding: 10px 18px;
+ font-size: 13px;
+ font-weight: 700;
+ cursor: pointer;
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ }
+
+ .shortlist-trigger:hover {
+ opacity: 0.92;
+ }
+
+ .container {
+ max-width: 1120px;
+ margin: 0 auto;
+ padding: 20px;
+ }
+
+ /* 2. Warm Amber Top 3 Standout Picks Box */
+ .top-picks {
+ background-color: var(--amber-tint);
+ border: 1px solid var(--amber-border);
+ border-left: 5px solid var(--amber);
+ border-radius: 12px;
+ padding: 18px 20px;
+ margin-bottom: 20px;
+ }
+
+ .top-picks-label {
+ font-size: 12px;
+ font-weight: 800;
+ text-transform: uppercase;
+ letter-spacing: 0.08em;
+ color: var(--amber);
+ margin: 0 0 12px 0;
+ }
+
+ .top-picks-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 12px;
+ }
+
+ .top-pick-card {
+ background-color: #FFFFFF;
+ border: 1px solid var(--amber-border);
+ border-radius: 10px;
+ padding: 12px 14px;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ gap: 8px;
+ }
+
+ .top-pick-title {
+ font-size: 14px;
+ font-weight: 700;
+ color: var(--slate-900);
+ margin: 0;
+ }
+
+ .top-pick-meta {
+ font-size: 12px;
+ color: var(--slate-600);
+ margin-top: 2px;
+ }
+
+ .top-pick-actions {
+ display: flex;
+ gap: 8px;
+ align-items: center;
+ }
+
+ /* 3. Search & Multi-Filter Controls */
+ .controls {
+ background-color: var(--card-bg);
+ border: 1px solid var(--slate-200);
+ border-radius: 12px;
+ padding: 16px;
+ margin-bottom: 22px;
+ display: flex;
+ flex-direction: column;
+ gap: 12px;
+ }
+
+ .search-row {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 10px;
+ align-items: center;
+ }
+
+ .search-input {
+ flex: 1 1 260px;
+ padding: 10px 14px;
+ border: 1px solid var(--slate-200);
+ border-radius: 8px;
+ font-size: 14px;
+ color: var(--slate-900);
+ background-color: var(--mist-bg);
+ }
+
+ .search-input:focus {
+ outline: 2px solid var(--teal);
+ background-color: #FFFFFF;
+ }
+
+ .filter-group {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ gap: 8px;
+ }
+
+ .filter-label {
+ font-size: 11px;
+ font-weight: 700;
+ text-transform: uppercase;
+ letter-spacing: 0.06em;
+ color: var(--slate-500);
+ min-width: 68px;
+ }
+
+ .pill {
+ border: 1px solid var(--slate-200);
+ background-color: #FFFFFF;
+ color: var(--slate-800);
+ border-radius: 999px;
+ padding: 6px 12px;
+ font-size: 12px;
+ font-weight: 600;
+ cursor: pointer;
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }
+
+ .pill .count {
+ font-size: 11px;
+ font-weight: 700;
+ opacity: 0.8;
+ }
+
+ .pill[data-tier="easy-hop"] {
+ border-color: #99F6E4;
+ background-color: var(--teal-soft);
+ color: var(--teal);
+ }
+
+ .pill[data-tier="west-seattle"] {
+ border-color: #BAE6FD;
+ background-color: var(--sound-soft);
+ color: var(--sound);
+ }
+
+ .pill[data-tier="worth-drive"] {
+ border-color: var(--amber-border);
+ background-color: var(--amber-soft);
+ color: var(--amber);
+ }
+
+ .pill.active {
+ background-color: var(--coral);
+ border-color: var(--coral);
+ color: #FFFFFF;
+ }
+
+ .pill.active .count {
+ opacity: 0.95;
+ }
+
+ /* 4. White Event Cards */
+ .cards-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+ gap: 14px;
+ }
+
+ .card {
+ background-color: var(--card-bg);
+ border: 1px solid var(--slate-200);
+ border-radius: 12px;
+ padding: 16px;
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ transition: border-color 0.15s ease;
+ }
+
+ .card.highlight {
+ border: 2px solid var(--coral);
+ }
+
+ .badges {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 6px;
+ align-items: center;
+ }
+
+ .badge {
+ display: inline-block;
+ border-radius: 999px;
+ padding: 2px 9px;
+ font-size: 11px;
+ font-weight: 700;
+ }
+
+ .badge-today {
+ background-color: var(--coral-soft);
+ color: var(--coral);
+ }
+
+ .badge-tomorrow {
+ background-color: var(--indigo-soft);
+ color: var(--indigo);
+ }
+
+ .badge-easy-hop {
+ background-color: var(--teal-soft);
+ color: var(--teal);
+ }
+
+ .badge-west-seattle {
+ background-color: var(--sound-soft);
+ color: var(--sound);
+ }
+
+ .badge-worth-drive {
+ background-color: var(--amber-soft);
+ color: var(--amber);
+ }
+
+ .badge-cat {
+ background-color: var(--mist-bg);
+ color: var(--slate-600);
+ border: 1px solid var(--slate-200);
+ }
+
+ .card-title {
+ margin: 0;
+ font-size: 16px;
+ font-weight: 800;
+ color: var(--slate-900);
+ }
+
+ .card-title a {
+ text-decoration: none;
+ }
+
+ .card-title a:hover {
+ text-decoration: underline;
+ color: var(--teal);
+ }
+
+ .card-when {
+ font-size: 12px;
+ font-weight: 700;
+ color: var(--slate-800);
+ }
+
+ .card-venue {
+ font-size: 12px;
+ color: var(--slate-600);
+ }
+
+ .card-why {
+ margin: 0;
+ font-size: 13px;
+ color: var(--slate-800);
+ flex: 1;
+ }
+
+ .card-footer {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ justify-content: space-between;
+ gap: 8px;
+ padding-top: 10px;
+ border-top: 1px solid var(--slate-200);
+ }
+
+ .ticket-pill {
+ font-size: 12px;
+ font-weight: 700;
+ color: var(--slate-900);
+ }
+
+ .btn-row {
+ display: inline-flex;
+ gap: 6px;
+ align-items: center;
+ }
+
+ .btn-sm {
+ border: 1px solid var(--slate-200);
+ background-color: var(--mist-bg);
+ color: var(--slate-800);
+ border-radius: 7px;
+ padding: 5px 10px;
+ font-size: 12px;
+ font-weight: 600;
+ cursor: pointer;
+ }
+
+ .btn-sm:hover {
+ border-color: var(--slate-500);
+ }
+
+ .btn-star.starred {
+ background-color: var(--coral-soft);
+ border-color: var(--coral);
+ color: var(--coral);
+ }
+
+ .empty-state {
+ grid-column: 1 / -1;
+ text-align: center;
+ padding: 36px 20px;
+ background-color: #FFFFFF;
+ border: 1px dashed var(--slate-200);
+ border-radius: 12px;
+ color: var(--slate-600);
+ }
+
+ /* 5. Saved Shortlist Drawer */
+ .drawer-backdrop {
+ position: fixed;
+ inset: 0;
+ background-color: rgba(15, 23, 42, 0.45);
+ display: none;
+ justify-content: flex-end;
+ z-index: 50;
+ }
+
+ .drawer-backdrop.open {
+ display: flex;
+ }
+
+ .drawer {
+ width: 100%;
+ max-width: 420px;
+ height: 100%;
+ background-color: #FFFFFF;
+ display: flex;
+ flex-direction: column;
+ border-left: 1px solid var(--slate-200);
+ }
+
+ .drawer-header {
+ background-color: var(--slate-900);
+ color: #FFFFFF;
+ padding: 18px 20px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+
+ .drawer-header h2 {
+ margin: 0;
+ font-size: 17px;
+ font-weight: 800;
+ }
+
+ .drawer-body {
+ padding: 16px 20px;
+ overflow-y: auto;
+ flex: 1;
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ }
+
+ .shortlist-item {
+ border: 1px solid var(--slate-200);
+ border-radius: 9px;
+ padding: 10px 12px;
+ display: flex;
+ justify-content: space-between;
+ gap: 10px;
+ align-items: flex-start;
+ }
+
+ .drawer-footer {
+ border-top: 1px solid var(--slate-200);
+ padding: 14px 20px;
+ display: flex;
+ gap: 8px;
+ background-color: var(--mist-bg);
+ }
+
+ .btn-primary {
+ flex: 1;
+ background-color: var(--teal);
+ color: #FFFFFF;
+ border: none;
+ border-radius: 8px;
+ padding: 10px 14px;
+ font-size: 13px;
+ font-weight: 700;
+ cursor: pointer;
+ }
+
+ .plain-export {
+ width: 100%;
+ min-height: 90px;
+ margin-top: 8px;
+ font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+ font-size: 11px;
+ padding: 8px;
+ border: 1px solid var(--slate-200);
+ border-radius: 6px;
+ display: none;
+ }
+
+/* Additions for the rolling 7-day board */
+:root { --forest: #3F6212; --forest-soft: #ECFCCB; }
+.pill[data-tier="day-trip"] { border-color: #BEF264; background-color: var(--forest-soft); color: var(--forest); }
+.pill[data-tier].active { background-color: var(--coral); border-color: var(--coral); color: #FFFFFF; }
+.badge-day-trip { background-color: var(--forest-soft); color: var(--forest); }
+.badge-day { background-color: #F1F5F9; color: var(--slate-800); }
+.badge-confirm { background-color: #FFFFFF; color: var(--slate-600); border: 1px dashed var(--slate-500); }
+.hero-tagline { margin-top: 6px; font-size: 14px; color: #CBD5E1; }
+.day-heading { grid-column: 1 / -1; margin: 14px 0 0; font-size: 18px; font-weight: 800; color: var(--slate-900); }
+.day-heading:first-child { margin-top: 0; }
+.day-heading span { font-size: 13px; font-weight: 600; color: var(--slate-500); margin-left: 6px; }
+.notice { background: var(--amber-soft); color: var(--slate-900); border-radius: 10px; padding: 12px 16px; margin-bottom: 16px; font-size: 14px; }
+.foot { max-width: 1120px; margin: 0 auto; padding: 8px 20px; font-size: 13px; color: var(--slate-600); }
+[hidden] { display: none !important; }
+.search-input { font-size: 16px; }
+.pill, .btn-sm { min-height: 34px; }
+.card-why { font-size: 14px; }
+.card-when, .card-venue { font-size: 13px; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .cards-grid { grid-template-columns: 1fr; }
+  .filter-group { flex-wrap: nowrap; overflow-x: auto; margin-right: -16px; padding-bottom: 4px; }
+  .filter-group .pill { flex: none; }
+}

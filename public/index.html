@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This Week PNW</title>
+<meta name="description" content="Things to do in the next 7 days around Seattle, plus day trips within about 2 hours.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230F172A'/><path d='M4 25 13 10l5 8 3-4 7 11z' fill='%23CCFBF1'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="hero-inner">
+  <div>
+    <h1>This Week PNW</h1>
+    <div class="hero-dates" id="windowLabel"></div>
+    <div class="hero-tagline">Seattle and anywhere worth the drive within 2 hours</div>
+  </div>
+  <button type="button" class="shortlist-trigger" id="openDrawerBtn">&#9733; Saved Shortlist (<span id="shortlistCount">0</span>)</button>
+</div></header>
+<main class="container">
+  <div class="notice" id="notice" role="status" hidden></div>
+  <section class="top-picks" id="topPicks" aria-labelledby="picksTitle">
+    <h2 class="top-picks-label" id="picksTitle">Top picks this week</h2>
+    <div class="top-picks-grid" id="topPicksGrid"></div>
+  </section>
+  <section class="controls" aria-label="Filter events">
+    <div class="search-row">
+      <input type="search" id="searchInput" class="search-input" placeholder="Search events, venues or towns" aria-label="Search events">
+      <button type="button" class="pill" id="savedOnlyBtn">&#9733; Saved only</button>
+      <button type="button" class="btn-sm" id="resetBtn">Reset</button>
+    </div>
+    <div class="filter-group" id="dayFilters" role="group" aria-label="Day"></div>
+    <div class="filter-group" id="areaFilters" role="group" aria-label="Area"></div>
+    <div class="filter-group" id="catFilters" role="group" aria-label="Type"></div>
+  </section>
+  <section class="cards-grid" id="cards" aria-label="Events"></section>
+</main>
+<footer class="foot" id="foot"></footer>
+<div class="drawer-backdrop" id="backdrop" role="dialog" aria-modal="true" aria-label="Saved shortlist"><div class="drawer">
+  <div class="drawer-header"><h2>Saved Shortlist</h2><button type="button" class="btn-sm" id="closeDrawerBtn">Close</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-footer"><button type="button" class="btn-primary" id="copyBtn">Copy as plain list</button><button type="button" class="btn-sm" id="clearBtn">Clear</button></div>
+</div></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1074 @@
+{
+  "updated": "2026-12-27",
+  "coversThrough": "2027-01-05",
+  "topPicks": [
+    "tractor-square-dance-dec28",
+    "bellevue-nye-market",
+    "alki-polar-plunge-2027",
+    "raptors-skagit-flats",
+    "paris-chansons",
+    "pearl-django",
+    "kenyon-pocket-sessions-jan"
+  ],
+  "events": [
+    {
+      "id": "ellington-sacred-music-2026",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "7:30 PM (student quintet in the lobby at 6:30)",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Duke Ellington's Sacred Music",
+      "venue": "Town Hall Seattle, First Hill",
+      "why": "Earshot Jazz's annual big-band and choral concert in the Great Hall, now in its 38th year.",
+      "tickets": "$10–$85",
+      "url": "https://www.earshot.org/duke-ellingtons-sacred-music/",
+      "direct": true
+    },
+    {
+      "id": "studio-one-showcase",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Studio One Singers Showcase",
+      "venue": "Hidden Hall, Fremont",
+      "why": "Reggae veterans Winston \"Flames\" Jarrett and Papa Michigan share a bill with the Rootsonic Band.",
+      "tickets": "$20",
+      "url": "https://www.tixr.com/groups/hiddenhall/events/studio-one-singers-showcase-featuring-winston-flames-jarrett-meets-papa-michigan-plus-the-rootsonic-band-dj-johnny-horn-mc-davin-michael-stedman-217088",
+      "direct": true
+    },
+    {
+      "id": "knowmads-nectar",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "8:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "KnowMads with Karma Knows",
+      "venue": "Nectar Lounge, Fremont",
+      "why": "Homegrown Seattle hip-hop in a mid-sized Fremont room.",
+      "tickets": "$17",
+      "url": "https://www.tixr.com/groups/nectarlounge/events/knowmads-with-karma-knows-213959",
+      "direct": true
+    },
+    {
+      "id": "pame-vol-2",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "5:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "PÁME Vol. 002: Before We Begin Again",
+      "venue": "Pono Ranch, Ballard",
+      "why": "A free end-of-year gathering close to home.",
+      "tickets": "Free",
+      "url": "https://www.visitballard.com/event/pame-vol-002-before-we-begin-again/",
+      "direct": true
+    },
+    {
+      "id": "smallest-bear-sunset",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "The Smallest Bear With The Biggest Paws, Merchant Mariner, One Machine Heart",
+      "venue": "The Sunset Tavern, Ballard",
+      "why": "A three-band local bill on Ballard Ave. Ages 21+.",
+      "tickets": "$16",
+      "url": "https://dice.fm/event/6ad6e232a42bf50001bfe96c",
+      "direct": true
+    },
+    {
+      "id": "lucy-darling-holidays",
+      "dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "time": "Sun 4:00 PM; Mon and Tue 8:00 PM",
+      "area": "easy-hop",
+      "category": "show",
+      "title": "Lucy Darling of the Holidays",
+      "venue": "Neptune Theatre, U District",
+      "why": "Carisa Hendrix's quick-witted magic and comedy character hosts a holiday variety show.",
+      "tickets": "Check box office",
+      "url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/",
+      "direct": true
+    },
+    {
+      "id": "kenny-g-jazz-alley",
+      "dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "7:30 and 9:30 PM; Sun, Jan 3 at 7:30 PM only",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Kenny G",
+      "venue": "Dimitriou's Jazz Alley, Belltown",
+      "why": "A hometown run in a seated dinner club, far smaller than his usual rooms.",
+      "tickets": "$104",
+      "url": "https://www.earshot.org/event/kenny-g/2026-12-26/1/",
+      "direct": true
+    },
+    {
+      "id": "dlux-trio-alley",
+      "dates": [
+        "2026-12-27",
+        "2027-01-03"
+      ],
+      "time": "8:00 PM",
+      "area": "west-seattle",
+      "category": "music",
+      "title": "DLux Jazz Trio",
+      "venue": "The Alley, West Seattle Junction",
+      "why": "Live jazz in a Prohibition-style speakeasy.",
+      "tickets": "Check venue",
+      "url": "https://www.earshot.org/event/dlux-jazz-trio-2/2026-12-27/",
+      "direct": true
+    },
+    {
+      "id": "garden-dlights-2026",
+      "dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "4:30–9:30 PM (last entry 9:00)",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Garden d'Lights",
+      "venue": "Bellevue Botanical Garden, Bellevue",
+      "why": "The final week of the botanical garden's light display.",
+      "tickets": "Check tickets",
+      "url": "https://bellevuebotanical.org/garden-dlights/",
+      "direct": true
+    },
+    {
+      "id": "issaquah-reindeer-2026",
+      "dates": [
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "time": "10:30 AM–3:30 PM",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Issaquah Reindeer Festival",
+      "venue": "Cougar Mountain Zoo, Issaquah",
+      "why": "Last four days to meet the reindeer this season.",
+      "tickets": "Check tickets",
+      "url": "https://www.zevago.app/events/issaquah-reindeer-festival-at-cougar-mountain-zoo-through-de-xong1",
+      "direct": true
+    },
+    {
+      "id": "mark-lewis-bremerton",
+      "dates": [
+        "2026-12-27"
+      ],
+      "time": "4:30 PM",
+      "area": "day-trip",
+      "category": "music",
+      "title": "Mark Lewis Trio",
+      "venue": "Remedy Speakeasy, Bremerton",
+      "why": "Free jazz a ferry ride away, early enough for an easy trip home.",
+      "tickets": "Free",
+      "url": "https://www.earshot.org/event/mark-lewis-trio-9/",
+      "direct": true
+    },
+    {
+      "id": "tractor-square-dance-dec28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "time": "6:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Tractor Square Dance",
+      "venue": "Tractor Tavern, Ballard",
+      "why": "Old Time Music Union plays live while Tony Mates calls the steps.",
+      "tickets": "Free",
+      "url": "https://www.ticketweb.com/event/tractor-square-dance-old-time-tractor-tickets/15014523",
+      "direct": true
+    },
+    {
+      "id": "adorn-release-show",
+      "dates": [
+        "2026-12-28"
+      ],
+      "time": "8:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Adorn release show with Arrhythmia and Hoarse",
+      "venue": "The Sunset Tavern, Ballard",
+      "why": "A record-release night on what is usually a quiet Monday.",
+      "tickets": "$16",
+      "url": "https://dice.fm/event/6b09e3bd4270ee0001edfbb1",
+      "direct": true
+    },
+    {
+      "id": "mo-jam-dec28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "time": "8:00 PM (sign-ups 7:30)",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Mo' Jam Mondays",
+      "venue": "Nectar Lounge, Fremont",
+      "why": "A long-running open jam where players sign up and sit in.",
+      "tickets": "Free",
+      "url": "https://www.tixr.com/groups/nectarlounge/events/mo-jam-mondays-215500",
+      "direct": true
+    },
+    {
+      "id": "westside-trio-alley",
+      "dates": [
+        "2026-12-28",
+        "2027-01-04"
+      ],
+      "time": "8:00 PM",
+      "area": "west-seattle",
+      "category": "music",
+      "title": "Westside Trio",
+      "venue": "The Alley, West Seattle Junction",
+      "why": "Monday-night jazz in a small speakeasy.",
+      "tickets": "Check venue",
+      "url": "https://www.earshot.org/event/westside-trio-6/2026-12-28/",
+      "direct": true
+    },
+    {
+      "id": "easy-street-quiz",
+      "dates": [
+        "2026-12-28"
+      ],
+      "time": "Check venue",
+      "area": "west-seattle",
+      "category": "community",
+      "title": "Music Quiz Monday",
+      "venue": "Easy Street Records, West Seattle Junction",
+      "why": "Music trivia inside a beloved record store and café.",
+      "tickets": "Check venue",
+      "url": "https://easystreetonline.com/",
+      "direct": false
+    },
+    {
+      "id": "model-train-festival-30",
+      "dates": [
+        "2026-12-28"
+      ],
+      "time": "Check venue",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "30th Annual Model Train Festival",
+      "venue": "Washington State History Museum, Tacoma",
+      "why": "A milestone year for the museum's model railroad takeover. It runs on other dates too.",
+      "tickets": "Check museum",
+      "url": "https://everout.com/seattle/top-events/",
+      "direct": false
+    },
+    {
+      "id": "carlos-dias-samba",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "7:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Looking for Jazz, I Found Samba: Carlos Dias",
+      "venue": "The Royal Room, Columbia City",
+      "why": "A samba-meets-jazz set in one of the city's best listening rooms.",
+      "tickets": "$20–$25",
+      "url": "https://www.earshot.org/event/looking-for-jazz-i-found-samba-carlos-dias/",
+      "direct": true
+    },
+    {
+      "id": "musical-game-night",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "7:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Musical Game Night!",
+      "venue": "Chapel Performance Space, Wallingford",
+      "why": "Aidan Gold leads a playful experimental evening in the Good Shepherd Center chapel.",
+      "tickets": "Donation",
+      "url": "https://www.earshot.org/event/musical-game-night/",
+      "direct": true
+    },
+    {
+      "id": "miller-time-nectar",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "Check venue",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Miller Time: Steve Miller Band tribute, with Canadian Bakin'",
+      "venue": "Nectar Lounge, Fremont",
+      "why": "Steve Miller hits, plus an opener devoted to Canadian rock.",
+      "tickets": "Check venue",
+      "url": "https://www.tixr.com/groups/nectarlounge/events/miller-time-a-tribute-to-the-steve-miller-band-with-canadian-bakin-hits-from-the-great-white-north--205742",
+      "direct": true
+    },
+    {
+      "id": "chet-baker-everett",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "6:30 PM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "The Music of Chet Baker",
+      "venue": "16Eleven, Everett",
+      "why": "An evening of Chet Baker's cool-jazz repertoire in Everett.",
+      "tickets": "Check venue",
+      "url": "https://www.earshot.org/event/the-music-of-chet-baker/",
+      "direct": true
+    },
+    {
+      "id": "new-year-who-dis",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "7:00 PM (doors 6:00)",
+      "area": "easy-hop",
+      "category": "show",
+      "title": "New Year, Who Dis? Comedy Showcase",
+      "venue": "Laughs Comedy Club, U District",
+      "why": "A stand-up sampler the night before the crowds come out.",
+      "tickets": "Check venue",
+      "url": "https://aroundseattle.events/events/new-year-who-dis-comedy-showcase-december-30-700-pm-20261230",
+      "direct": true
+    },
+    {
+      "id": "chimanga-ukama",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Blessing Bled Chimanga & the Ukama Band",
+      "venue": "The Rabbit Box, Pike Place Market",
+      "why": "A tour kickoff show in a small theater under the Market.",
+      "tickets": "Check venue",
+      "url": "https://www.therabbitboxseattle.com",
+      "direct": false
+    },
+    {
+      "id": "old-coast-sunset",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "Check venue",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Old Coast, Mike Frazier & the MF Band, Brenna Bruce",
+      "venue": "The Sunset Tavern, Ballard",
+      "why": "A three-act midweek bill on Ballard Ave.",
+      "tickets": "Check venue",
+      "url": "https://link.dice.fm/L4cc2e3701d2?pid=f8b95fbd",
+      "direct": true
+    },
+    {
+      "id": "andy-coe-nye",
+      "dates": [
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "time": "Check venue",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Andy Coe Band: two-night New Year's run",
+      "venue": "Hidden Hall, Fremont",
+      "why": "A two-night stand, so you can go Wednesday and skip New Year's Eve crowds.",
+      "tickets": "Check venue",
+      "url": "https://www.tixr.com/groups/hiddenhall/events/andy-coe-band-nye-2-nights--210887",
+      "direct": true
+    },
+    {
+      "id": "megazapper-spark",
+      "dates": [
+        "2026-12-30"
+      ],
+      "time": "2:30 PM",
+      "area": "day-trip",
+      "category": "show",
+      "title": "MegaZapper Electrical Show",
+      "venue": "SPARK Museum, Bellingham",
+      "why": "Giant indoor lightning at a museum of electrical invention.",
+      "tickets": "Check museum",
+      "url": "https://www.bellingham.org/eventdetail/33679/megazapper-electrical-show",
+      "direct": true
+    },
+    {
+      "id": "nye-long-winters",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:00 and 10:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "New Year's Eve with The Long Winters",
+      "venue": "The Triple Door, Downtown",
+      "why": "John Roderick's Seattle indie-rock band in a seated supper club, with an early show if midnight isn't the goal.",
+      "tickets": "$85–$130",
+      "url": "https://aroundseattle.events/events/new-years-eve-with-the-long-winters",
+      "direct": true
+    },
+    {
+      "id": "nye-artist-home-tractor",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "9:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Artist Home's 13th Annual NYE Bash",
+      "venue": "Tractor Tavern, Ballard",
+      "why": "Smokey Brights, Shaina Shepherd and other local favorites trade songs all night.",
+      "tickets": "About $64",
+      "url": "https://everout.com/seattle/newyearseve/",
+      "direct": false
+    },
+    {
+      "id": "nye-80s-nectar",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "8:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Back to the 80s New Year's Eve with Nite Wave",
+      "venue": "Nectar Lounge, Fremont",
+      "why": "New-wave covers, from Duran Duran to the Cure, with a DJ between sets.",
+      "tickets": "$50",
+      "url": "https://www.tixr.com/groups/nectarlounge/events/back-to-the-80s-new-year-s-eve-party-featuring-nite-wave-209746",
+      "direct": true
+    },
+    {
+      "id": "nye-sunset",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "9:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "NYE Bash: Constant Lovers, Anthers, Stetson Heat Seeker",
+      "venue": "The Sunset Tavern, Ballard",
+      "why": "The loud, inexpensive option for midnight on Ballard Ave.",
+      "tickets": "$20",
+      "url": "https://link.dice.fm/s1b150307bfa?pid=f8b95fbd",
+      "direct": true
+    },
+    {
+      "id": "nye-conor-byrne",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "Check venue",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "New Year's Eve with Lindstrom and the Limit + Sugar Bones",
+      "venue": "Conor Byrne Pub, Ballard",
+      "why": "A neighborhood-pub New Year's in Ballard's co-op music room.",
+      "tickets": "About $19",
+      "url": "https://www.conorbyrnepub.com/#/events/201440",
+      "direct": true
+    },
+    {
+      "id": "nye-world-chant",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:00–9:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "New Year's Eve World Chant with Gina Salā and Friends",
+      "venue": "Center for Spiritual Living, Ballard",
+      "why": "A calm, sing-along way to end the year, done by 9.",
+      "tickets": "$30 advance, $40 door",
+      "url": "https://everout.com/seattle/newyearseve/",
+      "direct": false
+    },
+    {
+      "id": "nye-lushy",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Lushy",
+      "venue": "Triple Door MQ Stage & Lounge, Downtown",
+      "why": "Free cocktail-lounge pop on New Year's Eve.",
+      "tickets": "Free",
+      "url": "https://aroundseattle.events/events/lushy-20261231",
+      "direct": true
+    },
+    {
+      "id": "nye-lucy-darling",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:30 and 10:30 PM",
+      "area": "easy-hop",
+      "category": "show",
+      "title": "Lucy Darling's New Year's Extravaganza",
+      "venue": "Neptune Theatre, U District",
+      "why": "The New Year's edition of the magic-and-comedy variety show.",
+      "tickets": "Check box office",
+      "url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
+      "direct": true
+    },
+    {
+      "id": "burke-noon-years-eve",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "From 10:00 AM (countdown 11:50)",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Noon Year's Eve Party",
+      "venue": "Burke Museum, U District",
+      "why": "Balloon drop, dance party and fossil-themed crafts for anyone who won't make midnight.",
+      "tickets": "Included with admission",
+      "url": "https://aroundseattle.events/events/fossil-finders-its-about-time-noon-years-eve-party-20261231",
+      "direct": true
+    },
+    {
+      "id": "nye-seattle-center",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "From 8:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "New Year's Eve at Seattle Center",
+      "venue": "Seattle Center, Uptown",
+      "why": "Free music at the Armory and a fountain light show before the midnight countdown.",
+      "tickets": "Free",
+      "url": "https://aroundseattle.events/events/new-years-eve-at-seattle-center-20261231",
+      "direct": true
+    },
+    {
+      "id": "ws-bowl-nye",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "Check venue",
+      "area": "west-seattle",
+      "category": "community",
+      "title": "New Year's Eve All-You-Can-Bowl Party",
+      "venue": "West Seattle Bowl, West Seattle",
+      "why": "Bowling into the new year at the neighborhood lanes.",
+      "tickets": "Check venue",
+      "url": "https://allevents.in/seattle/new-year",
+      "direct": false
+    },
+    {
+      "id": "bellevue-nye-market",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "3:00–9:00 PM",
+      "area": "eastside-nearby",
+      "category": "market",
+      "title": "Bellevue New Year's Eve Night Market",
+      "venue": "Main Street, Old Bellevue",
+      "why": "More than 50 makers plus food trucks, wrapped up early enough to be anywhere by midnight.",
+      "tickets": "Free",
+      "url": "https://bellevuewa.gov/events/bellevue-new-years-eve-night-market",
+      "direct": true
+    },
+    {
+      "id": "monroe-swing-nye",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:00 PM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "Swing into the New Year!",
+      "venue": "Monroe Community Senior Center, Monroe",
+      "why": "A small-town arts council dance with a $10 door and a cash bar.",
+      "tickets": "$10",
+      "url": "https://aroundseattle.events/events/the-monroe-arts-council-presents-swing-into-the-new-year-20261231",
+      "direct": true
+    },
+    {
+      "id": "first-night-port-townsend-2026",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "3:00–7:00 PM (lantern parade 6:00)",
+      "area": "day-trip",
+      "category": "community",
+      "title": "First Night Port Townsend",
+      "venue": "Downtown Port Townsend",
+      "why": "Live music, lantern making, a parade and early fireworks. Allow about 2.5 hours by road.",
+      "tickets": "Free; some shows ticketed",
+      "url": "https://www.theproductionalliance.org/firstnight",
+      "direct": true
+    },
+    {
+      "id": "california-honeydrops-nye",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "7:30 PM",
+      "area": "day-trip",
+      "category": "music",
+      "title": "The California Honeydrops",
+      "venue": "Mount Baker Theatre, Bellingham",
+      "why": "Horn-driven soul and R&B in a historic theater on New Year's Eve.",
+      "tickets": "Check box office",
+      "url": "https://www.bellingham.org/eventdetail/33229/the-california-honeydrops",
+      "direct": true
+    },
+    {
+      "id": "old-city-hall-90s-neon",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "6:00–9:00 PM",
+      "area": "day-trip",
+      "category": "community",
+      "title": "New Year's Eve at Old City Hall: '90s Neon!",
+      "venue": "Whatcom Museum, Bellingham",
+      "why": "A dress-up party inside Bellingham's landmark city hall, over by 9.",
+      "tickets": "Check museum",
+      "url": "https://www.bellingham.org/eventdetail/33718/new-years-eve-at-old-city-hall-90s-neon",
+      "direct": true
+    },
+    {
+      "id": "kiana-masquerade",
+      "dates": [
+        "2026-12-31"
+      ],
+      "time": "5:30 PM",
+      "area": "day-trip",
+      "category": "show",
+      "title": "Midnight at the Masquerade",
+      "venue": "Kiana Lodge, Poulsbo",
+      "why": "A waterfront murder-mystery dinner with its ball drop at 9.",
+      "tickets": "$40–$100",
+      "url": "https://aroundseattle.events/events/midnight-at-the-masquerade-20261231",
+      "direct": true
+    },
+    {
+      "id": "high-on-fire-showbox",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "8:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "High On Fire with ZEKE",
+      "venue": "The Showbox, Downtown",
+      "why": "A heavy metal and punk double bill to blow out the cobwebs.",
+      "tickets": "Check venue",
+      "url": "https://www.showboxpresents.com/events/detail/1612168",
+      "direct": true
+    },
+    {
+      "id": "jack-grady-rabbit-box",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "time": "6:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Jack Grady: New Year's Day and Saturday shows",
+      "venue": "The Rabbit Box, Pike Place Market",
+      "why": "Early-evening sets in an intimate room, easy to pair with dinner.",
+      "tickets": "Check venue",
+      "url": "https://www.therabbitboxseattle.com",
+      "direct": false
+    },
+    {
+      "id": "shane-torres",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "Fri and Sat 7:00 and 9:30 PM; Sun 7:00 PM",
+      "area": "easy-hop",
+      "category": "show",
+      "title": "Shane Torres",
+      "venue": "Emerald City Comedy Club, Capitol Hill",
+      "why": "A touring stand-up headliner for the holiday weekend. Ages 21+.",
+      "tickets": "Check venue",
+      "url": "https://www.emeraldcitycomedy.com/shows/400221",
+      "direct": true
+    },
+    {
+      "id": "clay-curious-saltstone",
+      "dates": [
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "time": "6:30–8:30 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Clay Curious",
+      "venue": "Saltstone Ceramics, Wallingford",
+      "why": "A one-time introduction to clay. Confirm that the studio is open on New Year's Day.",
+      "tickets": "$100",
+      "url": "https://everout.com/seattle/events/?category=classes-workshops-crafts",
+      "direct": false
+    },
+    {
+      "id": "alki-polar-plunge-2027",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "10:00 AM sharp",
+      "area": "west-seattle",
+      "category": "community",
+      "title": "Alki Beach Polar Bear Plunge",
+      "venue": "2701 Alki Ave SW, West Seattle",
+      "why": "Thousands run into Puget Sound together. Bring a big towel and something for the food bank.",
+      "tickets": "Free",
+      "url": "https://westseattleblog.com/event/new-years-2027-polar-bear-plunge-at-alki-beach/",
+      "direct": true
+    },
+    {
+      "id": "renton-double-dip-2027",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "10:00 AM",
+      "area": "eastside-nearby",
+      "category": "community",
+      "title": "Polar Bear Double Dip",
+      "venue": "Gene Coulon Park, Renton",
+      "why": "A New Year's lake plunge followed by a second dip at the aquatic center.",
+      "tickets": "Check listing",
+      "url": "https://www.zevago.app/events/polar-bear-double-dip-2027-renton-coulon-park-and-henry-mose-yim56",
+      "direct": true
+    },
+    {
+      "id": "lc-trio-third-place",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "7:00 PM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "LC Trio",
+      "venue": "Third Place Commons, Lake Forest Park",
+      "why": "A low-key New Year's Day set beside a great bookstore.",
+      "tickets": "Check venue",
+      "url": "https://www.earshot.org/event/lc-trio/",
+      "direct": true
+    },
+    {
+      "id": "meerkerk-winter-walk",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "1:00–2:30 PM",
+      "area": "day-trip",
+      "category": "community",
+      "title": "Winter Walk at Meerkerk Gardens",
+      "venue": "Meerkerk Gardens, Greenbank, Whidbey Island",
+      "why": "A guided New Year's Day walk through a quiet woodland garden.",
+      "tickets": "Check listing",
+      "url": "https://whidbeycamanoislands.com/events-calendar/",
+      "direct": false
+    },
+    {
+      "id": "eng-family-home-tour",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "11:00 AM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Pilot Tour: Historic Eng Family Home",
+      "venue": "Wing Luke Museum, Chinatown-International District",
+      "why": "A new tour being tried out inside a historic family home.",
+      "tickets": "Check venue",
+      "url": "https://www.wingluke.org/events/2027-eng-tour-102",
+      "direct": true
+    },
+    {
+      "id": "pinch-pot-class",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "12:30 and 3:00 PM; also Sat 6:30 PM",
+      "area": "easy-hop",
+      "category": "class",
+      "title": "Pinch Pot Pottery Class",
+      "venue": "Seattle (address on the booking page)",
+      "why": "Two hours, no wheel and no experience needed, and you take your piece home.",
+      "tickets": "$70",
+      "url": "https://classbento.com/pottery-class-pinch-pot-seattle",
+      "direct": true
+    },
+    {
+      "id": "victims-of-love-eagles",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "7:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Victims of Love: A Tribute to The Eagles",
+      "venue": "The Triple Door, Downtown",
+      "why": "Big harmonies and a dinner-table view.",
+      "tickets": "$25–$35",
+      "url": "https://thetripledoor.net/event/6735988/779960765/victims-of-love-a-tribute-to-the-eagles",
+      "direct": true
+    },
+    {
+      "id": "brivele-blue-moon",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "7:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Brivele and Fruit Dove",
+      "venue": "Blue Moon Tavern, U District",
+      "why": "A folk bill at one of Seattle's most storied taverns.",
+      "tickets": "Check venue",
+      "url": "https://www.eventbrite.com/e/brivele-fruit-dove-at-the-blue-moon-tickets-2005597951462",
+      "direct": true
+    },
+    {
+      "id": "silvertooth-sunset",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "8:00 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Silvertooth, Upleft, Maybe Even",
+      "venue": "The Sunset Tavern, Ballard",
+      "why": "Three bands, one short walk down Ballard Ave. Ages 21+.",
+      "tickets": "$16",
+      "url": "https://dice.fm/event/6ae3f2e206f99f0001abc0ec",
+      "direct": true
+    },
+    {
+      "id": "zamor-liszt-bellevue",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "7:30 PM",
+      "area": "eastside-nearby",
+      "category": "music",
+      "title": "Ludovic Zamor: Liszt Transcriptions",
+      "venue": "Meydenbauer Center Theatre, Bellevue",
+      "why": "A solo piano program of Liszt's showpiece arrangements.",
+      "tickets": "Check box office",
+      "url": "https://www.zevago.app/events/ludovic-zamor-liszt-transcriptions-piano-solo-at-meydenbauer-2sxom",
+      "direct": true
+    },
+    {
+      "id": "come-from-away-everett",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "2:00 PM",
+      "area": "eastside-nearby",
+      "category": "show",
+      "title": "Come From Away",
+      "venue": "Village Theatre, Everett",
+      "why": "The Gander, Newfoundland musical in a downtown Everett theater.",
+      "tickets": "Check box office",
+      "url": "https://aroundseattle.events/events/come-from-away-20270102",
+      "direct": true
+    },
+    {
+      "id": "raptors-skagit-flats",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "10:00 AM–12:00 PM",
+      "area": "day-trip",
+      "category": "class",
+      "title": "Introduction to Raptors of Skagit Flats",
+      "venue": "Padilla Bay Reserve, Mount Vernon",
+      "why": "A free talk in peak hawk season. The first 12 to sign up can join a field trip afterward.",
+      "tickets": "Free",
+      "url": "https://oazis.app/en/event/introduction-to-raptors-of-skagit-flats",
+      "direct": true
+    },
+    {
+      "id": "paris-chansons",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "7:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Paris Chansons",
+      "venue": "The Triple Door, Downtown",
+      "why": "French chanson in a seated supper club.",
+      "tickets": "$35–$45",
+      "url": "https://www.earshot.org/event/paris-chansons-2/",
+      "direct": true
+    },
+    {
+      "id": "mario-kart-clock-out",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "5:00 PM",
+      "area": "easy-hop",
+      "category": "community",
+      "title": "Raised By TV: Mario Kart 64 Tourney",
+      "venue": "Clock-Out Lounge, Beacon Hill",
+      "why": "A Nintendo 64 tournament in a neighborhood music bar.",
+      "tickets": "$9–$16",
+      "url": "https://www.ticketweb.com/event/raised-by-tv-presents-mario-clock-out-lounge-tickets/14428444",
+      "direct": true
+    },
+    {
+      "id": "ballard-farmers-market-jan3",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "From 9:00 AM",
+      "area": "easy-hop",
+      "category": "market",
+      "title": "Ballard Farmers Market",
+      "venue": "Ballard Ave NW, Ballard",
+      "why": "The first Sunday market of 2027.",
+      "tickets": "Free entry",
+      "url": "https://www.sfmamarkets.com/ballard-farmers-market",
+      "direct": true
+    },
+    {
+      "id": "ws-farmers-market-jan3",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "From 10:00 AM",
+      "area": "west-seattle",
+      "category": "market",
+      "title": "West Seattle Farmers Market",
+      "venue": "West Seattle Junction",
+      "why": "The first Junction market of 2027.",
+      "tickets": "Free entry",
+      "url": "https://seattlefarmersmarkets.org/wsfm",
+      "direct": true
+    },
+    {
+      "id": "cafe-classics-kirkland",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "2:00–3:30 PM",
+      "area": "eastside-nearby",
+      "category": "class",
+      "title": "Cafe Classics Workshop",
+      "venue": "Seattle Coffee Gear, Kirkland Urban",
+      "why": "Hands-on practice making cappuccinos, lattes and flat whites.",
+      "tickets": "Check listing",
+      "url": "https://www.eventbrite.com/e/cafe-classics-workshop-with-seattle-coffee-gear-tickets-2004148255382",
+      "direct": true
+    },
+    {
+      "id": "schack-impressionist-flowers",
+      "dates": [
+        "2027-01-03"
+      ],
+      "time": "6:00–9:00 PM",
+      "area": "eastside-nearby",
+      "category": "class",
+      "title": "How to Paint Flowers Like an Impressionist",
+      "venue": "Schack Art Center, Everett",
+      "why": "A single-evening painting class at Everett's community arts center.",
+      "tickets": "Check listing",
+      "url": "https://www.schack.org/classes-workshops-events",
+      "direct": false
+    },
+    {
+      "id": "mo-jam-jan4",
+      "dates": [
+        "2027-01-04"
+      ],
+      "time": "Check venue",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Mo' Jam Mondays (first of 2027)",
+      "venue": "Nectar Lounge, Fremont",
+      "why": "The weekly open jam returns for the new year.",
+      "tickets": "Check venue",
+      "url": "https://www.tixr.com/groups/nectarlounge/events/mo-jam-mondays-218930",
+      "direct": true
+    },
+    {
+      "id": "pearl-django",
+      "dates": [
+        "2027-01-05"
+      ],
+      "time": "7:30 PM (doors 5:30)",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Pearl Django",
+      "venue": "Dimitriou's Jazz Alley, Belltown",
+      "why": "The Northwest's long-running Gypsy-jazz band, seated with dinner.",
+      "tickets": "$41",
+      "url": "https://www.earshot.org/event/pearl-django-9/2027-01-05/",
+      "direct": true
+    },
+    {
+      "id": "guilhem-fourty",
+      "dates": [
+        "2027-01-05"
+      ],
+      "time": "7:30 PM",
+      "area": "easy-hop",
+      "category": "music",
+      "title": "Guilhem Fourty Quartet",
+      "venue": "The Royal Room, Columbia City",
+      "why": "A quartet date in a room built for listening.",
+      "tickets": "$20–$25",
+      "url": "https://www.earshot.org/event/guilhem-fourty-quartet/",
+      "direct": true
+    },
+    {
+      "id": "kenyon-pocket-sessions-jan",
+      "dates": [
+        "2027-01-05"
+      ],
+      "time": "7:00–10:00 PM",
+      "area": "west-seattle",
+      "category": "music",
+      "title": "Kenyon Hall Pocket Sessions",
+      "venue": "Kenyon Hall, 7904 35th Ave SW, West Seattle",
+      "why": "A monthly Tuesday session in the neighborhood's old community hall.",
+      "tickets": "Check venue",
+      "url": "https://www.kenyonhall.org/events/pcktsesh-jan27",
+      "direct": true
+    }
+  ]
+}
